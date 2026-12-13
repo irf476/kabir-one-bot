@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset=utf-8>
+<title>Kabir One Bot — Live-Ready Setup</title>
+<style>body{font-family:sans-serif;max-width:820px;margin:24px auto;
+padding:0 16px;background:#0b1220;color:#e8eef7}
+.card{background:#141e33;border:1px solid #2a3a5c;border-radius:12px;
+padding:16px;margin:14px 0}h1{color:#f5c542}.band{color:#ff7b72}
+.ok{color:#3fb950}table{border-collapse:collapse}td,th{
+border:1px solid #2a3a5c;padding:6px 10px}</style></head><body>
+<h1>Kabir One Bot — Live-Ready Setup</h1>
+<p><b>Sach saaf:</b> setup ready hai, <span class="band">live trading
+abhi band hai</span> — broker ki likhit manzoori aate hi switch on
+hoga. India BLOCKED hai. Kenya pehla desh (PENDING).</p>
+<div class="card"><h2>Step 1 — Registration / Login</h2>
+<p>Naam, email, password, desh. India se registration band hai.</p></div>
+<div class="card"><h2>Step 2 — Desh jaanch</h2>
+<p>Kenya: <b>PENDING</b> — customer waitlist mein jata hai.
+Baaki desh: OFF. VERIFIED desh aaj: 0.</p></div>
+<div class="card"><h2>Step 3 — Broker Connect</h2>
+<p>Customer apna broker account jodega (OAuth/API). Paisa uske apne
+broker account mein rahega. <b>Withdrawal permission kabhi nahi</b>
+— aisi permission aate hi system rok deta hai.</p></div>
+<div class="card"><h2>Step 4 — Auto-Trading Consent</h2>
+<p>Customer ki saaf haan bina Auto ON nahi hota. Customer kabhi bhi
+rok sakta hai.</p></div>
+<div class="card"><h2>Step 5 — Dashboard</h2>
+<p>Auto ON/OFF, Emergency Kill Switch, positions, history,
+Risk setting 7% / Profit target 4% (target hai, guarantee nahi).</p>
+<p>Customer: TEST Customer (internal)</p></div>
+<div class="card"><h2>Waitlist</h2><table><tr><th>Naam</th><th>Desh</th>
+<th>Broker</th><th>Sthiti</th><th></th></tr><tr><td>TEST Customer (internal)</td><td>KE</td><td>Sandbox Broker</td><td>WAITLIST_PENDING_APPROVAL</td><td>TEST</td></tr></table></div>
+<!DOCTYPE html><html><head><meta charset=utf-8>
+<title>Kabir One Bot Dashboard</title></head><body>
+<h1>Kabir One Bot — Dashboard (sandbox)</h1>
+<p>Customer: cust-d5c17cf01b | Country: KE
+(PENDING) | Balance: 104012.50</p>
+<p>Auto: ON | Consent:
+haan | Kill switch:
+OFF</p>
+<p><b>Live gate: BAND — KE: country PENDING, VERIFIED nahi; Broker ki likhit API/auto-trading permission nahi; Owner live-activation approval nahi</b></p>
+<p>Risk setting: 7.0% | Profit target: 4.0%
+(target hai, guarantee nahi) | Max exposure: 25.0% |
+Daily loss band: 8.0%</p>
+<h2>Positions</h2><table border=1><tr><th>Symbol</th><th>Side</th>
+<th>Qty</th><th>Entry</th><th>SL</th><th>TP</th></tr><tr><td colspan=6>Koi position nahi</td></tr></table>
+<h2>History</h2><pre>[
+ {
+  &quot;event&quot;: &quot;FILL&quot;,
+  &quot;symbol&quot;: &quot;XAUUSD&quot;,
+  &quot;side&quot;: &quot;BUY&quot;,
+  &quot;qty&quot;: 12.5,
+  &quot;price&quot;: 2000.0,
+  &quot;broker_order_id&quot;: &quot;SBX-2&quot;
+ },
+ {
+  &quot;event&quot;: &quot;CLOSE&quot;,
+  &quot;symbol&quot;: &quot;XAUUSD&quot;,
+  &quot;price&quot;: 2321.0,
+  &quot;pnl&quot;: 4012.5,
+  &quot;reason&quot;: &quot;take-profit&quot;
+ }
+]</pre>
+<h2>Logs</h2><pre>[
+ {
+  &quot;kind&quot;: &quot;AUTO&quot;,
+  &quot;detail&quot;: &quot;ON&quot;
+ },
+ {
+  &quot;kind&quot;: &quot;ORDER&quot;,
+  &quot;detail&quot;: &quot;XAUUSD BUY qty=12.500000 risk=500.00 status=FILLED&quot;
+ },
+ {
+  &quot;kind&quot;: &quot;AUTO_EXIT&quot;,
+  &quot;detail&quot;: &quot;XAUUSD take-profit pnl-check price=2321.0&quot;
+ }
+]</pre>
+</body></html>
+</body></html>

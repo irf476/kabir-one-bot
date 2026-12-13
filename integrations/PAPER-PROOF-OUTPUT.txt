@@ -1,0 +1,49 @@
+================================================================
+KABIR ONE BOT — PAPER AUTO BUY/SELL SABOOT (virtual, broker NAHI)
+Capital ₹10,00,000 | Risk 4% = ₹40,000 | Objective 7% = ₹70,000
+================================================================
+Consent record: haan (paper mode, terms v1)
+Dashboard Auto ON: {'auto_on': True, 'mode': 'paper'}
+
+[TRADE 1] UP XAU_USD @2650 -> FILLED_PAPER PAPER-0001
+  Capital use ₹150000 | Risk seema ₹40000 | Objective ₹70000
+  SL 1943.33 | Target 3886.67
+  Price target paar -> TARGET_HIT | P&L ₹70000
+
+[TRADE 2] DOWN EUR_USD @1.1000 -> FILLED_PAPER PAPER-0002
+  Price SL paar -> SL_HIT | P&L ₹-40000 (risk seema ke andar)
+
+[WAIT] BTCUSDT WAIT signal -> WAIT (order nahi)
+[TRADE 3] UP BTCUSDT -> FILLED_PAPER PAPER-0003
+[KILL SWITCH] band position: 1 | Auto ON ab: False
+
+--- ORDER HISTORY ---
+ PAPER-0001 UP XAU_USD entry 2650.0000 exit 3886.6667 TARGET_HIT P&L ₹70000
+ PAPER-0002 DOWN EUR_USD entry 1.1000 exit 1.3933 SL_HIT P&L ₹-40000
+ PAPER-0003 UP BTCUSDT entry 97000.0000 exit 97000.0000 KILL_SWITCH P&L ₹0
+
+--- P&L SAAR ---
+{
+ "mode": "paper",
+ "closed_trades": 3,
+ "open_trades": 0,
+ "total_pnl": 30000.0,
+ "day_pnl": 30000.0,
+ "wins": 1,
+ "losses": 1,
+ "note": "Paper/Demo P&L virtual hai; 4% risk aur 7% objective parameter hain, guaranteed profit nahi."
+}
+
+--- MONITORING ---
+ mode: paper
+ country: IN
+ auto_on: False
+ capital: 1000000.0
+ balance: 1030000.0
+ open_exposure: 0
+ day_pnl: 30000.0
+ trades_today: 3
+ live_status: DISABLED — legal + broker approval pending
+
+Trade log entries: 23
+SACH: ye PAPER hai. Asal broker/demo order NAHI hua. Demo order account-owner token ke baad hoga.

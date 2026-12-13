@@ -1,0 +1,58 @@
+Kabir One Bot Live Engine — Test Output 13 Dec 2026 Phase 2
+== demo_sandbox.py ==
+Order: FILLED SBX-2 fill 2000.0
+Position: [{'symbol': 'XAUUSD', 'side': 'BUY', 'quantity': 12.5, 'entry': 2000.0, 'stop_loss': 1960.0, 'take_profit': 2320.0}]
+Tick 1955 exits: ['CLOSED']
+Balance after SL exit: 99437.5
+Live gate KE: (False, ['KE: country PENDING, VERIFIED nahi', 'Broker ki likhit API/auto-trading permission nahi', 'Owner live-activation approval nahi'])
+Live gate IN: (False, ['IN: country BLOCKED (India hard block)', 'Broker ki likhit API/auto-trading permission nahi', 'Owner live-activation approval nahi'])
+
+== naye tests ==
+test_incomplete_approval_rejected (test_live_engine.TestCountryGate.test_incomplete_approval_rejected) ... ok
+test_india_cannot_be_verified (test_live_engine.TestCountryGate.test_india_cannot_be_verified) ... ok
+test_india_engine_blocked (test_live_engine.TestCountryGate.test_india_engine_blocked) ... ok
+test_india_registration_blocked (test_live_engine.TestCountryGate.test_india_registration_blocked) ... ok
+test_kenya_pending_live_gate_closed (test_live_engine.TestCountryGate.test_kenya_pending_live_gate_closed) ... ok
+test_live_adapter_rejects_india_even_with_flags (test_live_engine.TestCountryGate.test_live_adapter_rejects_india_even_with_flags) ... ok
+test_live_adapter_rejects_without_all_three (test_live_engine.TestCountryGate.test_live_adapter_rejects_without_all_three) ... ok
+test_live_gate_opens_only_with_all_three (test_live_engine.TestCountryGate.test_live_gate_opens_only_with_all_three) ... ok
+test_unknown_country_off (test_live_engine.TestCountryGate.test_unknown_country_off) ... ok
+test_adapter_idempotency (test_live_engine.TestEngine.test_adapter_idempotency) ... ok
+test_auto_off_and_no_consent_block (test_live_engine.TestEngine.test_auto_off_and_no_consent_block) ... ok
+test_customer_stop_and_kill_switch (test_live_engine.TestEngine.test_customer_stop_and_kill_switch) ... ok
+test_disconnect_unknown_no_resend (test_live_engine.TestEngine.test_disconnect_unknown_no_resend) ... ok
+test_duplicate_signal_blocked (test_live_engine.TestEngine.test_duplicate_signal_blocked) ... ok
+test_modify_and_cancel_limit (test_live_engine.TestEngine.test_modify_and_cancel_limit) ... ok
+test_signal_to_fill_and_sl_exit (test_live_engine.TestEngine.test_signal_to_fill_and_sl_exit) ... ok
+test_tp_auto_exit_profit (test_live_engine.TestEngine.test_tp_auto_exit_profit) ... ok
+test_withdrawal_scope_rejected (test_live_engine.TestEngine.test_withdrawal_scope_rejected) ... ok
+test_daily_loss_halt (test_live_engine.TestRiskEngine.test_daily_loss_halt) ... ok
+test_defaults_7_risk_4_target (test_live_engine.TestRiskEngine.test_defaults_7_risk_4_target) ... ok
+test_drawdown_halt (test_live_engine.TestRiskEngine.test_drawdown_halt) ... ok
+test_exposure_cap_full_blocks (test_live_engine.TestRiskEngine.test_exposure_cap_full_blocks) ... ok
+test_old_model_configurable (test_live_engine.TestRiskEngine.test_old_model_configurable) ... ok
+test_profit_target_price (test_live_engine.TestRiskEngine.test_profit_target_price) ... ok
+test_sizing_risk_not_exposure (test_live_engine.TestRiskEngine.test_sizing_risk_not_exposure) ... ok
+test_sizing_tight_sl_risk_binds (test_live_engine.TestRiskEngine.test_sizing_tight_sl_risk_binds) ... ok
+test_sl_direction_and_missing (test_live_engine.TestRiskEngine.test_sl_direction_and_missing) ... ok
+test_dashboard_http_roundtrip (test_live_engine.TestStoreDashboard.test_dashboard_http_roundtrip) ... /usr/lib/python3.12/unittest/case.py:589: ResourceWarning: unclosed <socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 41287)>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_password_hash (test_live_engine.TestStoreDashboard.test_password_hash) ... ok
+test_vault_fail_closed_and_no_plaintext (test_live_engine.TestStoreDashboard.test_vault_fail_closed_and_no_plaintext) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.791s
+
+OK
+
+== purani Phase1 suite ==
+.....................
+----------------------------------------------------------------------
+Ran 21 tests in 0.001s
+
+OK
+
+== purani integrations suite ==
+570 unittest PASS + test_subscription_backend script-mode 29 PASS / 0 FAIL (1 loader ERROR pre-existing script-mode, Phase1 note ke anusaar; purana code chhua nahi)

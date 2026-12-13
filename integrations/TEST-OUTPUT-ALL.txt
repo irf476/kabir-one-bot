@@ -1,0 +1,16 @@
+Kabir One Bot test saboot — 12 Dec 2026
+== integrations/tests/test_auto_engine.py
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK
+== integrations/tests/test_integrations.py
+----------------------------------------------------------------------
+Ran 40 tests in 0.004s
+
+OK
+== integrations/tests/test_subscription_backend.py
+PASS backend order log
+PASS backend 404
+
+26 PASS / 0 FAIL

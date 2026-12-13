@@ -1,0 +1,648 @@
+{
+  "generated_at_ist": "2026-12-12T17:20:30.632706+05:30",
+  "sach": "Public API asal chali; private bina key 401; order lifecycle mock hai, asal order nahi laga.",
+  "coindcx_public_ticker": {
+    "endpoint": "GET https://api.coindcx.com/exchange/ticker",
+    "called_at_ist": "2026-12-12T17:20:30.633255+05:30",
+    "http_status": 200,
+    "response_bytes": 194622,
+    "total_markets_in_response": 968,
+    "auth": "none (public)",
+    "picked": {
+      "BTCINR": {
+        "market": "BTCINR",
+        "change_24_hour": "2.0695015475116868",
+        "high": "4893889",
+        "low": "4662000",
+        "volume": "45393722.4705379",
+        "last_price": "4879544.9000000000",
+        "bid": "4875000.0000000000",
+        "ask": "4879544.9000000000",
+        "timestamp": 1797076232
+      },
+      "ETHINR": {
+        "market": "ETHINR",
+        "change_24_hour": "1.000604809417457",
+        "high": "149932",
+        "low": "144000",
+        "volume": "12399680.1994404",
+        "last_price": "149461.2000000000",
+        "bid": "148745.8000000000",
+        "ask": "149464.0000000000",
+        "timestamp": 1797076232
+      },
+      "SOLINR": {
+        "market": "SOLINR",
+        "change_24_hour": "1.5054281437640865",
+        "high": "5916.9",
+        "low": "5671.1",
+        "volume": "16801101.8660303",
+        "last_price": "5899.8000000000",
+        "bid": "5877.9000000000",
+        "ask": "5914.5000000000",
+        "timestamp": 1797076232
+      },
+      "USDTINR": {
+        "market": "USDTINR",
+        "change_24_hour": "0.5852593988691598",
+        "high": "101.58",
+        "low": "100.5",
+        "volume": "69199676.62559755",
+        "last_price": "101.4000000000",
+        "bid": "101.3100000000",
+        "ask": "101.4000000000",
+        "timestamp": 1797076232
+      },
+      "XRPINR": {
+        "market": "XRPINR",
+        "change_24_hour": "0.4542348862514867",
+        "high": "79.663",
+        "low": "77.15",
+        "volume": "7687341.048752737",
+        "last_price": "79.3930000000",
+        "bid": "79.0020000000",
+        "ask": "79.5900000000",
+        "timestamp": 1797076232
+      }
+    }
+  },
+  "coindcx_btc_inr_rule": {
+    "endpoint": "GET https://api.coindcx.com/exchange/v1/markets_details",
+    "called_at_ist": "2026-12-12T17:20:31.556560+05:30",
+    "http_status": 200,
+    "response_bytes": 538735,
+    "total_rows": 968,
+    "market": "BTCINR",
+    "rule": {
+      "coindcx_name": "BTCINR",
+      "base_currency_short_name": "INR",
+      "target_currency_short_name": "BTC",
+      "target_currency_name": "Bitcoin",
+      "base_currency_name": "Indian Rupee",
+      "base_currency_precision": 1,
+      "target_currency_precision": 5,
+      "min_quantity": 1e-05,
+      "max_quantity": 2,
+      "max_quantity_market": 0.0158,
+      "min_price": 3511201,
+      "max_price": 31600800,
+      "min_notional": 100,
+      "max_leverage": null,
+      "max_leverage_short": null,
+      "step": 1e-05,
+      "order_types": [
+        "limit_order",
+        "market_order"
+      ],
+      "symbol": "BTCINR",
+      "ecode": "I",
+      "bo_sl_safety_percent": 1,
+      "pair": "I-BTC_INR",
+      "status": "active"
+    }
+  },
+  "coindcx_private_bina_key": {
+    "endpoint": "POST https://api.coindcx.com/exchange/v1/users/balances",
+    "called_at_ist": "2026-12-12T17:21:43.198657+05:30",
+    "http_status": 401,
+    "request_body": {
+      "timestamp": 1797076303198
+    },
+    "response": "{\"code\":401,\"message\":\"Invalid credentials\",\"status\":\"error\"}",
+    "matlab": "401 = private endpoint auth maang raha hai; sahi key+signature par yahi call balance degi"
+  },
+  "dhan_scrip_master": {
+    "endpoint": "GET https://images.dhan.co/api-data/api-scrip-master-detailed.csv",
+    "called_at_ist": "2026-12-12T17:21:02.724528+05:30",
+    "http_status": 200,
+    "response_bytes": 38192516,
+    "last_modified": "Sat, 12 Dec 2026 02:50:07 GMT",
+    "total_rows": 224490,
+    "auth": "none (public)"
+  },
+  "dhan_contracts": [
+    {
+      "resolved": true,
+      "underlying": "GOLDM",
+      "exchange": "MCX",
+      "segment": "M",
+      "instrument": "FUTCOM",
+      "security_id": "578779",
+      "display_name": "GOLDM JAN FUT",
+      "expiry": "2027-01-05",
+      "lot_size_in_master": "1.0",
+      "tick_size_in_master": "100.0000",
+      "freeze_qty": "100",
+      "next_contracts": [
+        {
+          "expiry": "2027-02-05",
+          "security_id": "581880",
+          "display_name": "GOLDM FEB FUT"
+        },
+        {
+          "expiry": "2027-03-05",
+          "security_id": "584500",
+          "display_name": "GOLDM MAR FUT"
+        }
+      ]
+    },
+    {
+      "resolved": true,
+      "underlying": "CRUDEOILM",
+      "exchange": "MCX",
+      "segment": "M",
+      "instrument": "FUTCOM",
+      "security_id": "576265",
+      "display_name": "CRUDEOILM DEC FUT",
+      "expiry": "2026-12-18",
+      "lot_size_in_master": "1.0",
+      "tick_size_in_master": "100.0000",
+      "freeze_qty": "1000",
+      "next_contracts": [
+        {
+          "expiry": "2027-01-19",
+          "security_id": "580378",
+          "display_name": "CRUDEOILM JAN FUT"
+        },
+        {
+          "expiry": "2027-02-19",
+          "security_id": "582833",
+          "display_name": "CRUDEOILM FEB FUT"
+        }
+      ]
+    },
+    {
+      "resolved": true,
+      "underlying": "GOLD",
+      "exchange": "MCX",
+      "segment": "M",
+      "instrument": "FUTCOM",
+      "security_id": "559933",
+      "display_name": "GOLD FEB FUT",
+      "expiry": "2027-02-05",
+      "lot_size_in_master": "1.0",
+      "tick_size_in_master": "100.0000",
+      "freeze_qty": "10",
+      "next_contracts": [
+        {
+          "expiry": "2027-04-05",
+          "security_id": "569424",
+          "display_name": "GOLD APR FUT"
+        },
+        {
+          "expiry": "2027-06-04",
+          "security_id": "575691",
+          "display_name": "GOLD JUN FUT"
+        }
+      ]
+    },
+    {
+      "resolved": true,
+      "underlying": "CRUDEOIL",
+      "exchange": "MCX",
+      "segment": "M",
+      "instrument": "FUTCOM",
+      "security_id": "576264",
+      "display_name": "CRUDEOIL DEC FUT",
+      "expiry": "2026-12-18",
+      "lot_size_in_master": "1.0",
+      "tick_size_in_master": "100.0000",
+      "freeze_qty": "100",
+      "next_contracts": [
+        {
+          "expiry": "2027-01-19",
+          "security_id": "580377",
+          "display_name": "CRUDEOIL JAN FUT"
+        },
+        {
+          "expiry": "2027-02-19",
+          "security_id": "582828",
+          "display_name": "CRUDEOIL FEB FUT"
+        }
+      ]
+    },
+    {
+      "resolved": false,
+      "underlying": "USDINR",
+      "exchange": "NSE",
+      "reason": "scrip master mein aaj ke baad expiry wala contract nahi",
+      "latest_expiry_in_master": "2026-06-26",
+      "contracts_in_master": 23
+    },
+    {
+      "resolved": false,
+      "underlying": "EURINR",
+      "exchange": "NSE",
+      "reason": "scrip master mein aaj ke baad expiry wala contract nahi",
+      "latest_expiry_in_master": "2026-06-26",
+      "contracts_in_master": 23
+    }
+  ],
+  "dhan_private_bina_token": [
+    {
+      "endpoint": "GET https://api.dhan.co/v2/positions",
+      "called_at_ist": "2026-12-12T17:21:22.135125+05:30",
+      "http_status": 401,
+      "response": "{\"errorType\":\"Invalid_Authentication\",\"errorCode\":\"DH-901\",\"errorMessage\":\"Client ID or user generated access token is invalid or expired.\"}"
+    },
+    {
+      "endpoint": "GET https://api.dhan.co/v2/fundlimit",
+      "called_at_ist": "2026-12-12T17:21:22.704038+05:30",
+      "http_status": 401,
+      "response": "{\"errorType\":\"Invalid_Authentication\",\"errorCode\":\"DH-901\",\"errorMessage\":\"Client ID or user generated access token is invalid or expired.\"}"
+    },
+    {
+      "endpoint": "GET https://api.dhan.co/v2/profile",
+      "called_at_ist": "2026-12-12T17:21:23.568124+05:30",
+      "http_status": 401,
+      "response": "{\"errorType\":\"Invalid_Authentication\",\"errorCode\":\"DH-901\",\"errorMessage\":\"Client ID or user generated access token is invalid or expired.\"}"
+    },
+    {
+      "endpoint": "GET https://api.dhan.co/v2/orders",
+      "called_at_ist": "2026-12-12T17:21:24.303871+05:30",
+      "http_status": 401,
+      "response": "{\"errorType\":\"Invalid_Authentication\",\"errorCode\":\"DH-901\",\"errorMessage\":\"Client ID or user generated access token is invalid or expired.\"}"
+    },
+    {
+      "endpoint": "POST https://api.dhan.co/v2/marketfeed/ltp",
+      "called_at_ist": "2026-12-12T17:21:24.959817+05:30",
+      "http_status": 401,
+      "request_body": {
+        "MCX_COMM": [
+          578779
+        ]
+      },
+      "response": "{\"Data\":{\"810\":\"ClientId is invalid\"},\"status\":\"failed\"}"
+    }
+  ],
+  "dhan_order_lifecycle_mock": {
+    "requests": [
+      {
+        "method": "POST",
+        "url": "https://api.dhan.co/v2/super/orders",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": {
+          "dhanClientId": "DEMO-CLIENT-ID",
+          "correlationId": "kabir-demo-customer-GOLDM",
+          "transactionType": "BUY",
+          "exchangeSegment": "MCX_COMM",
+          "productType": "INTRADAY",
+          "orderType": "LIMIT",
+          "validity": "DAY",
+          "securityId": "578779",
+          "quantity": 1,
+          "price": 150000.0,
+          "targetPrice": 160500.0,
+          "stopLossPrice": 144000.0,
+          "trailingJump": 0
+        }
+      },
+      {
+        "method": "GET",
+        "url": "https://api.dhan.co/v2/orders/MOCK-ORDER-1",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": null
+      },
+      {
+        "method": "PUT",
+        "url": "https://api.dhan.co/v2/super/orders/MOCK-ORDER-1",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": {
+          "legName": "STOP_LOSS_LEG",
+          "quantity": 1,
+          "price": 144750.0
+        }
+      },
+      {
+        "method": "DELETE",
+        "url": "https://api.dhan.co/v2/super/orders/MOCK-ORDER-1/ENTRY_LEG",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.dhan.co/v2/positions",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": null
+      },
+      {
+        "method": "GET",
+        "url": "https://api.dhan.co/v2/fundlimit",
+        "header_names": [
+          "Accept",
+          "Content-Type",
+          "access-token",
+          "client-id"
+        ],
+        "body": null
+      }
+    ],
+    "results": [
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "dhan",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      }
+    ]
+  },
+  "coindcx_order_lifecycle_mock": {
+    "entry_ltp_from_public_ticker": 4879544.9,
+    "sl_price_4pct": 4684363.1,
+    "target_price_7pct": 5221113.04,
+    "requests": [
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/create",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "side": "buy",
+          "order_type": "market_order",
+          "market": "BTCINR",
+          "total_quantity": 0.001,
+          "timestamp": 1797076294970
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/create",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "side": "sell",
+          "order_type": "limit_order",
+          "market": "BTCINR",
+          "total_quantity": 0.001,
+          "timestamp": 1797076294970,
+          "price_per_unit": 4684363.1
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/create",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "side": "sell",
+          "order_type": "limit_order",
+          "market": "BTCINR",
+          "total_quantity": 0.001,
+          "timestamp": 1797076294970,
+          "price_per_unit": 5221113.04
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/status",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "id": "MOCK-ORDER-1",
+          "timestamp": 1797076294970
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/active_orders",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "market": "BTCINR",
+          "timestamp": 1797076294970
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/orders/cancel",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "id": "MOCK-ORDER-1",
+          "timestamp": 1797076294970
+        }
+      },
+      {
+        "method": "POST",
+        "url": "https://api.coindcx.com/exchange/v1/users/balances",
+        "header_names": [
+          "Content-Type",
+          "X-AUTH-APIKEY",
+          "X-AUTH-SIGNATURE"
+        ],
+        "body": {
+          "timestamp": 1797076294970
+        }
+      }
+    ],
+    "results": [
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      },
+      {
+        "status": "SENT_MOCK",
+        "broker": "coindcx",
+        "mode": "paper",
+        "http_status": 200,
+        "response": {
+          "orderId": "MOCK-ORDER-1",
+          "orderStatus": "PENDING",
+          "note": "mock response, asal broker jawab nahi"
+        },
+        "network_call": true,
+        "mock": true
+      }
+    ],
+    "note": "CoinDCX spot mein bracket/modify nahi: SL+Target alag limit order, modify = cancel + naya order, OCO engine karega"
+  }
+}

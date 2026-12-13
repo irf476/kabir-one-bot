@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kabir-one-bot.pages.dev/sitemap.xml

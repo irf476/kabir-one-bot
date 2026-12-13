@@ -1,0 +1,18 @@
+Kabir One Bot — Customer Flow Proof (13 Dec 2026)
+TEST entry + sandbox. Asal paisa/order/customer nahi.
+Live trading BAND hai — broker manzoori baaki.
+
+1. Registration (Kenya): PENDING — waitlist WAITLIST_PENDING_APPROVAL, live=False
+2. Login: OK, desh KE (PENDING)
+3. India registration: BAND (India BLOCKED hai — registration/onboarding band hai)
+4. Broker connect: mode=sandbox, live gate khula=False
+   live band karan: KE: country PENDING, VERIFIED nahi
+   live band karan: Broker ki likhit API/auto-trading permission nahi
+   live band karan: Owner live-activation approval nahi
+5. Withdrawal permission: REJECT (Withdrawal/transfer permission band hai: ['withdraw'] — paisa customer ke apne broker account mein rahega)
+6. Sandbox order: FILLED XAUUSD qty=12.5000 fill=2000.0 SL=1960.0 TP=2320.00
+7. Auto exit (TP): ['CLOSED'], khuli position=0
+8. Sandbox balance: 100000.00 -> 104012.50 (nakli paisa, asal nahi)
+9. History record: [{"event": "FILL", "symbol": "XAUUSD", "side": "BUY", "qty": 12.5, "price": 2000.0, "broker_order_id": "SBX-2"}, {"event": "CLOSE", "symbol": "XAUUSD", "price": 2321.0, "pnl": 4012.5, "reason": "take-profit"}]
+10. Waitlist asal customer: 0 (TEST entry alag label ke saath)
+11. Dashboard: Auto=ON, consent=True, kill=False, risk=7.0%, target=4.0%

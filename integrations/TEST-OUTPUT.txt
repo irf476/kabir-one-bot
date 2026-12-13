@@ -1,0 +1,52 @@
+Kabir One Bot — Broker Integration Unit/Mock Test Saboot
+Tithi: 12 Dec 2026 | Python: Python 3.12.3 | Account/key/network: KOI NAHI (mock transport)
+Command: python3 integrations/tests/test_integrations.py
+==================================================================
+test_default_disabled_network_nahi (__main__.TestBinanceTestnet.test_default_disabled_network_nahi) ... ok
+test_live_mode_taala (__main__.TestBinanceTestnet.test_live_mode_taala) ... ok
+test_mock_transport_testnet_host_par_gaya (__main__.TestBinanceTestnet.test_mock_transport_testnet_host_par_gaya) ... ok
+test_payload_aur_signed_query_sahi (__main__.TestBinanceTestnet.test_payload_aur_signed_query_sahi) ... ok
+test_sign_sahi_fixed_vector (__main__.TestBinanceTestnet.test_sign_sahi_fixed_vector) ... ok
+test_withdrawal_on_key_reject (__main__.TestBinanceTestnet.test_withdrawal_on_key_reject) ... ok
+test_consent_bina_order_ruka (__main__.TestConsentGate.test_consent_bina_order_ruka) ... ok
+test_consent_ke_baad_demo_order_gaya (__main__.TestConsentGate.test_consent_ke_baad_demo_order_gaya) ... ok
+test_consent_revoke_block (__main__.TestConsentGate.test_consent_revoke_block) ... ok
+test_demo_consent_live_consent_nahi (__main__.TestConsentGate.test_demo_consent_live_consent_nahi) ... ok
+test_approval_bina_sab_desh_live_disabled_default (__main__.TestGeoBlock.test_approval_bina_sab_desh_live_disabled_default) ... ok
+test_desh_ajnabi_block (__main__.TestGeoBlock.test_desh_ajnabi_block) ... ok
+test_india_forex_live_band_paper_chalu (__main__.TestGeoBlock.test_india_forex_live_band_paper_chalu) ... ok
+test_restricted_desh_har_mode_band (__main__.TestGeoBlock.test_restricted_desh_har_mode_band) ... ok
+test_restricted_region_band (__main__.TestGeoBlock.test_restricted_region_band) ... ok
+test_default_disabled_network_nahi (__main__.TestIgDemo.test_default_disabled_network_nahi) ... ok
+test_live_mode_taala (__main__.TestIgDemo.test_live_mode_taala) ... ok
+test_payload_sahi (__main__.TestIgDemo.test_payload_sahi) ... ok
+test_session_password_store_nahi_hota (__main__.TestIgDemo.test_session_password_store_nahi_hota) ... ok
+test_password_otp_private_key_kabhi_store_nahi (__main__.TestKeyVault.test_password_otp_private_key_kabhi_store_nahi) ... ok
+test_repr_mein_key_nahi_dikhti (__main__.TestKeyVault.test_repr_mein_key_nahi_dikhti) ... ok
+test_roundtrip (__main__.TestKeyVault.test_roundtrip) ... ok
+test_tamper_pakda_gaya (__main__.TestKeyVault.test_tamper_pakda_gaya) ... ok
+test_withdrawal_on_key_reject (__main__.TestKeyVault.test_withdrawal_on_key_reject) ... ok
+test_kill_switch_sab_band_phir_release (__main__.TestKillSwitch.test_kill_switch_sab_band_phir_release) ... ok
+test_default_disabled_network_nahi (__main__.TestOandaPractice.test_default_disabled_network_nahi) ... ok
+test_live_mode_taala (__main__.TestOandaPractice.test_live_mode_taala) ... ok
+test_mock_transport_practice_host_par_gaya (__main__.TestOandaPractice.test_mock_transport_practice_host_par_gaya) ... ok
+test_payload_down_negative_units (__main__.TestOandaPractice.test_payload_down_negative_units) ... ok
+test_payload_sahi_up (__main__.TestOandaPractice.test_payload_sahi_up) ... ok
+test_token_bina_network_nahi (__main__.TestOandaPractice.test_token_bina_network_nahi) ... ok
+test_har_order_record_aur_secret_redacted (__main__.TestOrderLog.test_har_order_record_aur_secret_redacted) ... ok
+test_capital_15_percent_se_upar_block (__main__.TestRiskGuard.test_capital_15_percent_se_upar_block) ... ok
+test_capital_choice_galat_value_reject (__main__.TestRiskGuard.test_capital_choice_galat_value_reject) ... ok
+test_daily_trade_limit_wait (__main__.TestRiskGuard.test_daily_trade_limit_wait) ... ok
+test_kul_exposure_25_percent_cap_block (__main__.TestRiskGuard.test_kul_exposure_25_percent_cap_block) ... ok
+test_max_daily_loss_block (__main__.TestRiskGuard.test_max_daily_loss_block) ... ok
+test_risk_4_percent_ke_andar_allow (__main__.TestRiskGuard.test_risk_4_percent_ke_andar_allow) ... ok
+test_risk_4_percent_se_upar_block (__main__.TestRiskGuard.test_risk_4_percent_se_upar_block) ... ok
+test_stop_loss_bina_block (__main__.TestRiskGuard.test_stop_loss_bina_block) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.004s
+
+OK
+==================================================================
+Doosri jaanch: python3 -m unittest discover -s integrations/tests -> Ran 40 tests, OK
+Natija: 40 PASS / 0 FAIL

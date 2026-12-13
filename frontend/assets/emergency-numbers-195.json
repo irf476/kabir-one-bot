@@ -1,0 +1,1184 @@
+{
+ "title": "Kabir One Bot — Ambulance / Emergency Numbers, 195 Countries",
+ "source": "Wikipedia: List of emergency telephone numbers (page crawled 5 Dec 2026), cross-checked Ooma/Orbitika major countries, checked 11 Dec 2026",
+ "note": "Preview only, STRICT HOLD. Number badal sakte hain — live se pehle har desh ka official source se dobara verify lazmi. Bot khud ambulance nahi bhejta; user local emergency number par call karega.",
+ "count": 196,
+ "countries": [
+  {
+   "country": "Afghanistan",
+   "ambulance": "112",
+   "emergency": "119",
+   "status": "verified-source"
+  },
+  {
+   "country": "Albania",
+   "ambulance": "127 / 112 mobile",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Algeria",
+   "ambulance": "14",
+   "emergency": "1548",
+   "status": "verified-source"
+  },
+  {
+   "country": "Andorra",
+   "ambulance": "116",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Angola",
+   "ambulance": "112 / 116",
+   "emergency": "113",
+   "status": "verified-source"
+  },
+  {
+   "country": "Antigua and Barbuda",
+   "ambulance": "911",
+   "emergency": "911 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Argentina",
+   "ambulance": "107",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Armenia",
+   "ambulance": "103",
+   "emergency": "112 / 911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Australia",
+   "ambulance": "000",
+   "emergency": "000",
+   "status": "verified-source"
+  },
+  {
+   "country": "Austria",
+   "ambulance": "144",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Azerbaijan",
+   "ambulance": "103 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bahamas",
+   "ambulance": "911",
+   "emergency": "911 / 919",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bahrain",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bangladesh",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Barbados",
+   "ambulance": "511",
+   "emergency": "211",
+   "status": "verified-source"
+  },
+  {
+   "country": "Belarus",
+   "ambulance": "103",
+   "emergency": "102",
+   "status": "verified-source"
+  },
+  {
+   "country": "Belgium",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Belize",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Benin",
+   "ambulance": "112",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bhutan",
+   "ambulance": "112",
+   "emergency": "113",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bolivia",
+   "ambulance": "118",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bosnia and Herzegovina",
+   "ambulance": "124",
+   "emergency": "122",
+   "status": "verified-source"
+  },
+  {
+   "country": "Botswana",
+   "ambulance": "997",
+   "emergency": "999 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "Brazil",
+   "ambulance": "192",
+   "emergency": "190",
+   "status": "verified-source"
+  },
+  {
+   "country": "Brunei",
+   "ambulance": "991",
+   "emergency": "993",
+   "status": "verified-source"
+  },
+  {
+   "country": "Bulgaria",
+   "ambulance": "150 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Burkina Faso",
+   "ambulance": "112",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Burundi",
+   "ambulance": "112",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Cabo Verde",
+   "ambulance": "130",
+   "emergency": "132",
+   "status": "verified-source"
+  },
+  {
+   "country": "Cambodia",
+   "ambulance": "119",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Cameroon",
+   "ambulance": "119",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Canada",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Central African Republic",
+   "ambulance": "1220",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Chad",
+   "ambulance": "2251-4242",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Chile",
+   "ambulance": "131",
+   "emergency": "133",
+   "status": "verified-source"
+  },
+  {
+   "country": "China",
+   "ambulance": "120",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Colombia",
+   "ambulance": "125",
+   "emergency": "123",
+   "status": "verified-source"
+  },
+  {
+   "country": "Comoros",
+   "ambulance": "772-03-73",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Congo (DRC)",
+   "ambulance": "",
+   "emergency": "112",
+   "status": "local-verify-pending"
+  },
+  {
+   "country": "Congo (Republic)",
+   "ambulance": "",
+   "emergency": "117",
+   "status": "local-verify-pending"
+  },
+  {
+   "country": "Costa Rica",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Croatia",
+   "ambulance": "194 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Cuba",
+   "ambulance": "104",
+   "emergency": "106",
+   "status": "verified-source"
+  },
+  {
+   "country": "Cyprus",
+   "ambulance": "112 / 199",
+   "emergency": "112 / 199",
+   "status": "verified-source"
+  },
+  {
+   "country": "Czech Republic",
+   "ambulance": "155 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Côte d'Ivoire",
+   "ambulance": "185",
+   "emergency": "110 / 111 / 170",
+   "status": "verified-source"
+  },
+  {
+   "country": "Denmark",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Djibouti",
+   "ambulance": "19",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Dominica",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Dominican Republic",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Ecuador",
+   "ambulance": "131",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Egypt",
+   "ambulance": "123",
+   "emergency": "112 / 122",
+   "status": "verified-source"
+  },
+  {
+   "country": "El Salvador",
+   "ambulance": "132",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Equatorial Guinea",
+   "ambulance": "115",
+   "emergency": "114",
+   "status": "verified-source"
+  },
+  {
+   "country": "Eritrea",
+   "ambulance": "114",
+   "emergency": "113 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Estonia",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Eswatini",
+   "ambulance": "977",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Ethiopia",
+   "ambulance": "907",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Fiji",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Finland",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "France",
+   "ambulance": "15 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Gabon",
+   "ambulance": "1300",
+   "emergency": "1730",
+   "status": "verified-source"
+  },
+  {
+   "country": "Gambia",
+   "ambulance": "116",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Georgia",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Germany",
+   "ambulance": "112",
+   "emergency": "110 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Ghana",
+   "ambulance": "193",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Greece",
+   "ambulance": "166 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Grenada",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Guatemala",
+   "ambulance": "122 / 123",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Guinea",
+   "ambulance": "18",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Guinea-Bissau",
+   "ambulance": "119",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Guyana",
+   "ambulance": "913",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Haiti",
+   "ambulance": "116",
+   "emergency": "114",
+   "status": "verified-source"
+  },
+  {
+   "country": "Honduras",
+   "ambulance": "195",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Hungary",
+   "ambulance": "104 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Iceland",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "India",
+   "ambulance": "108 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Indonesia",
+   "ambulance": "118 / 119",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Iran",
+   "ambulance": "115",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Iraq",
+   "ambulance": "122",
+   "emergency": "112 / 911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Ireland",
+   "ambulance": "112 / 999",
+   "emergency": "112 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Israel",
+   "ambulance": "101",
+   "emergency": "100",
+   "status": "verified-source"
+  },
+  {
+   "country": "Italy",
+   "ambulance": "118 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Jamaica",
+   "ambulance": "110",
+   "emergency": "119",
+   "status": "verified-source"
+  },
+  {
+   "country": "Japan",
+   "ambulance": "119",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Jordan",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Kazakhstan",
+   "ambulance": "103",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Kenya",
+   "ambulance": "112 / 999 / 911",
+   "emergency": "112 / 999 / 911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Kiribati",
+   "ambulance": "194 / 195",
+   "emergency": "100 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Kuwait",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Kyrgyzstan",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Laos",
+   "ambulance": "195",
+   "emergency": "191",
+   "status": "verified-source"
+  },
+  {
+   "country": "Latvia",
+   "ambulance": "113",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Lebanon",
+   "ambulance": "140",
+   "emergency": "112 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Lesotho",
+   "ambulance": "121",
+   "emergency": "123",
+   "status": "verified-source"
+  },
+  {
+   "country": "Liberia",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Libya",
+   "ambulance": "193",
+   "emergency": "1515",
+   "status": "verified-source"
+  },
+  {
+   "country": "Liechtenstein",
+   "ambulance": "144",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Lithuania",
+   "ambulance": "033 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Luxembourg",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Madagascar",
+   "ambulance": "124",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Malawi",
+   "ambulance": "998",
+   "emergency": "997",
+   "status": "verified-source"
+  },
+  {
+   "country": "Malaysia",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Maldives",
+   "ambulance": "100",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mali",
+   "ambulance": "15 / 112",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Malta",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Marshall Islands",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mauritania",
+   "ambulance": "101",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mauritius",
+   "ambulance": "114",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mexico",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Micronesia",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Moldova",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Monaco",
+   "ambulance": "112 / 18",
+   "emergency": "17 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mongolia",
+   "ambulance": "103",
+   "emergency": "105",
+   "status": "verified-source"
+  },
+  {
+   "country": "Montenegro",
+   "ambulance": "124 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Morocco",
+   "ambulance": "15",
+   "emergency": "19 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "Mozambique",
+   "ambulance": "117",
+   "emergency": "119",
+   "status": "verified-source"
+  },
+  {
+   "country": "Myanmar",
+   "ambulance": "192",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Namibia",
+   "ambulance": "local town/city number",
+   "emergency": "10111",
+   "status": "local-verify-pending"
+  },
+  {
+   "country": "Nauru",
+   "ambulance": "111",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Nepal",
+   "ambulance": "102",
+   "emergency": "100 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "Netherlands",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "New Zealand",
+   "ambulance": "111",
+   "emergency": "111",
+   "status": "verified-source"
+  },
+  {
+   "country": "Nicaragua",
+   "ambulance": "128",
+   "emergency": "118",
+   "status": "verified-source"
+  },
+  {
+   "country": "Niger",
+   "ambulance": "15",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Nigeria",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "North Korea",
+   "ambulance": "local numbers only",
+   "emergency": "local numbers only",
+   "status": "local-verify-pending"
+  },
+  {
+   "country": "North Macedonia",
+   "ambulance": "194 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Norway",
+   "ambulance": "113",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Oman",
+   "ambulance": "9999",
+   "emergency": "9999 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "Pakistan",
+   "ambulance": "115 / 1122",
+   "emergency": "15",
+   "status": "verified-source"
+  },
+  {
+   "country": "Palau",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Palestine",
+   "ambulance": "101",
+   "emergency": "100",
+   "status": "verified-source"
+  },
+  {
+   "country": "Panama",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Papua New Guinea",
+   "ambulance": "111",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Paraguay",
+   "ambulance": "141",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Peru",
+   "ambulance": "106",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Philippines",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Poland",
+   "ambulance": "999 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Portugal",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Qatar",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Romania",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Russia",
+   "ambulance": "103 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Rwanda",
+   "ambulance": "912",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Saint Kitts and Nevis",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Saint Lucia",
+   "ambulance": "911 / 999",
+   "emergency": "911 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Saint Vincent and the Grenadines",
+   "ambulance": "911 / 999 / 112",
+   "emergency": "911 / 999 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Samoa",
+   "ambulance": "996",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "San Marino",
+   "ambulance": "118",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Sao Tome and Principe",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Saudi Arabia",
+   "ambulance": "997",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Senegal",
+   "ambulance": "18",
+   "emergency": "17",
+   "status": "verified-source"
+  },
+  {
+   "country": "Serbia",
+   "ambulance": "194",
+   "emergency": "192 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Seychelles",
+   "ambulance": "151",
+   "emergency": "112 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Sierra Leone",
+   "ambulance": "999",
+   "emergency": "019",
+   "status": "verified-source"
+  },
+  {
+   "country": "Singapore",
+   "ambulance": "995",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Slovakia",
+   "ambulance": "155 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Slovenia",
+   "ambulance": "112",
+   "emergency": "113",
+   "status": "verified-source"
+  },
+  {
+   "country": "Solomon Islands",
+   "ambulance": "111",
+   "emergency": "911 / 999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Somalia",
+   "ambulance": "999",
+   "emergency": "888",
+   "status": "verified-source"
+  },
+  {
+   "country": "South Africa",
+   "ambulance": "10177",
+   "emergency": "10111 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "South Korea",
+   "ambulance": "119",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "South Sudan",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Spain",
+   "ambulance": "112 / 061",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Sri Lanka",
+   "ambulance": "110",
+   "emergency": "119",
+   "status": "verified-source"
+  },
+  {
+   "country": "Sudan",
+   "ambulance": "999",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "Suriname",
+   "ambulance": "113",
+   "emergency": "115",
+   "status": "verified-source"
+  },
+  {
+   "country": "Sweden",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Switzerland",
+   "ambulance": "144",
+   "emergency": "117 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Syria",
+   "ambulance": "110",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Taiwan",
+   "ambulance": "119",
+   "emergency": "110",
+   "status": "verified-source"
+  },
+  {
+   "country": "Tajikistan",
+   "ambulance": "103",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Tanzania",
+   "ambulance": "114",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Thailand",
+   "ambulance": "1669",
+   "emergency": "191",
+   "status": "verified-source"
+  },
+  {
+   "country": "Timor-Leste",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Togo",
+   "ambulance": "8200",
+   "emergency": "117",
+   "status": "verified-source"
+  },
+  {
+   "country": "Tonga",
+   "ambulance": "933",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Trinidad and Tobago",
+   "ambulance": "811",
+   "emergency": "999 / 911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Tunisia",
+   "ambulance": "190",
+   "emergency": "197",
+   "status": "verified-source"
+  },
+  {
+   "country": "Turkey",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Turkmenistan",
+   "ambulance": "03 (mobile 003)",
+   "emergency": "02 (mobile 002)",
+   "status": "verified-source"
+  },
+  {
+   "country": "Tuvalu",
+   "ambulance": "999",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Uganda",
+   "ambulance": "911",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Ukraine",
+   "ambulance": "103",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "United Arab Emirates",
+   "ambulance": "998",
+   "emergency": "999",
+   "status": "verified-source"
+  },
+  {
+   "country": "United Kingdom",
+   "ambulance": "999 / 112",
+   "emergency": "999 / 112",
+   "status": "verified-source"
+  },
+  {
+   "country": "United States",
+   "ambulance": "911",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Uruguay",
+   "ambulance": "105",
+   "emergency": "911",
+   "status": "verified-source"
+  },
+  {
+   "country": "Uzbekistan",
+   "ambulance": "103 / 112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Vanuatu",
+   "ambulance": "112",
+   "emergency": "111",
+   "status": "verified-source"
+  },
+  {
+   "country": "Vatican City",
+   "ambulance": "112",
+   "emergency": "112",
+   "status": "verified-source"
+  },
+  {
+   "country": "Venezuela",
+   "ambulance": "911 / 171",
+   "emergency": "911 / 171",
+   "status": "verified-source"
+  },
+  {
+   "country": "Vietnam",
+   "ambulance": "115",
+   "emergency": "113",
+   "status": "verified-source"
+  },
+  {
+   "country": "Yemen",
+   "ambulance": "191",
+   "emergency": "194",
+   "status": "verified-source"
+  },
+  {
+   "country": "Zambia",
+   "ambulance": "992",
+   "emergency": "999 / 112 mobile",
+   "status": "verified-source"
+  },
+  {
+   "country": "Zimbabwe",
+   "ambulance": "994",
+   "emergency": "999 / 112 mobile",
+   "status": "verified-source"
+  }
+ ]
+}

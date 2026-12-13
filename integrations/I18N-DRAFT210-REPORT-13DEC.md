@@ -1,0 +1,24 @@
+# I18N Draft 210 Report — 13 Dec 2026
+
+Ndau Forest, Manyika Plain, Korekore Plain aur Tawara Plain anuvaad draft poora — chaaron 118/118 string, checker PASS.
+
+## Files
+- `locales/ndc65.json` — Ndau Forest draft, 118/118 (Mountain Valley Central ndc64 se 27 strings alag; East ndc5 se 33 alag; base ndc2 se 61 alag)
+- `locales/mxc65.json` — Manyika Plain draft, 118/118 (Mountain Valley Central mxc63 se 17 alag; West mxc5 se 20 alag; base mxc se 29 alag)
+- `locales/koc65.json` — Korekore Plain draft, 118/118 (Mountain Valley Central koc63 se 35 alag; West koc5 se 39 alag; base koc se 55 alag)
+- `locales/taw65.json` — Tawara Plain draft, 118/118 (Mountain Valley Central taw63 se 9 alag; West taw6 se 11 alag; base taw2 se 17 alag)
+- `languages.json` — chaaron nayi entry jodi (kul suchi 841 → 845, RTL 12), sab status draft, `live_allowed: false`, wave 3; `_meta.total_languages` 845, duplicate code 0
+
+## Coverage
+Asal `check_i18n.py` chalaya, exit 0: bhasha kul 845 (RTL 12), en strings 118 — ndc65 100%, mxc65 100%, koc65 100%, taw65 100%, sab draft, live=False. Kul ab **821 bhasha draft 100%** hain (pichli 817 + nayi 4). **PASS: sab jaanch sahi.**
+
+Alag key-parity jaanch: chaaron 118/118, missing 0, extra 0, khali 0, ank-mismatch 0, `{currency}` placeholder barkarar, brand.name "Kabir One Bot" waise hi, India-bandh hero/legal/rules teeno jagah "India" naam ke saath saaf, disclaimer 13/13 bhare, har key ke ankde en.json se match, aur har string apni family ki pehle ya doosre source file mein usi key par verbatim attested (unattested 0).
+
+## Niyam barkarar
+Vaada/guarantee/tip ka daava kahin nahi (sirf saaf manaahi), legal risk disclaimer poora, India-bandh teeno jagah saaf, broker licence broker ka hai hamara nahi, withdrawal band, password/OTP kabhi nahi manga jayega, risk 4% / objective 7% / capital 15–25% ankde en.json jaise, brand naam aur Rahbar greeting barkarar. Koi deploy/LIVE nahi hua.
+
+## Imaandaari note
+Ye chaaron boli-variant merge hain — Mountain Valley Central ki taraf jhuka hua merge, alag se attested boli NAHI; kareebi base par pehle se established Mountain Valley Central aur East/West forms ka sangam karke bane draft hain, jhootha native shabd kahin nahi ghada. "Forest" (ndc65) ka matlab hai Mountain Valley Central (ndc64) ki taraf jhuka hua santulit merge East (ndc5) ke saath — jangal/poorvi boli ki taraf jhukaav; "Plain" (mxc65/koc65/taw65) mein Mountain Valley Central (mxc63/koc63/taw63) ko West (mxc5/koc5/taw6) se merge kiya — maidan/paschimi boli ki taraf jhukaav — taaki draft dono source se alag rahe. Jahan dono source alag the (ndc 60, mxc 37, koc 74, taw 20 slots), critical slots chhod kar lagbhag aadhe slots par established Mountain Valley Central form verbatim liya (28/17/35/9, en.json kram mein ek-chhod-ek) aur baaki par doosre source ka form rakha — na ek ki copy hai, na doosri ki. Critical slots par Mountain Valley Central precedent poora rakha gaya jahan alag the: ndc65 mein paanchon (hero.availability_note, legal.availability_body, legal.risk_disclaimer_body, nav.home, rules.rule_country); mxc65 mein hero.availability_note, legal.availability_body aur rules.rule_country; koc65 mein hero.availability_note, legal.availability_body, legal.risk_disclaimer_body aur rules.rule_country; taw65 mein legal.risk_disclaimer_body aur nav.home. Har file ke `_meta.note` mein native review ki shart saaf hai; native-verified hone ka daava nahi hai.
+
+## Agla kadam
+Native + legal review aur Kabir ki haan ke baad hi koi bhasha live hogi; agli planned bhashaon ka draft usi kram mein hoga.

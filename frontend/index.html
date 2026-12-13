@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabir One Bot — Trading Discipline &amp; Risk Management Education</title>
+<meta name="description" content="Kabir One Bot: discipline-first Forex and crypto education for international users, starting with Kenya. Risk management, level records and clear rules. No profit is promised.">
+<meta name="keywords" content="Kabir One Bot, trading discipline, risk management, Forex education, Kenya Forex education, crypto education, level records, paper trading practice, capital protection">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a2a5e">
+<link rel="canonical" href="https://kabir-one-bot.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kabir One Bot">
+<meta property="og:title" content="Kabir One Bot — Trading Discipline &amp; Risk Management Education">
+<meta property="og:description" content="Discipline-first Forex and crypto education for international users, starting with Kenya. Clear risk rules, level records and paper practice. No profit is promised.">
+<meta property="og:url" content="https://kabir-one-bot.pages.dev/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kabir One Bot — Trading Discipline &amp; Risk Management Education">
+<meta name="twitter:description" content="Discipline-first Forex and crypto education for international users, starting with Kenya. Clear risk rules and level records. No profit is promised.">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#02061a;--gold:#d4af37;--gold2:#ffe9a3;--green:#00e676;--text:#fff8e1;--muted:#b9c8e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1100px 520px at 85% -10%,#3a2a05 0%,transparent 55%),radial-gradient(900px 600px at -10% 20%,#062a5e 0%,transparent 55%),linear-gradient(180deg,#04102e,#02061a 60%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.ticker{position:sticky;top:0;z-index:9;background:linear-gradient(90deg,#000814,#0a1c44,#000814);border-bottom:2px solid var(--gold);overflow:hidden;white-space:nowrap;padding:9px 0}
+.ticker .track{display:inline-block;animation:tick 38s linear infinite;font-weight:800;font-size:14px;letter-spacing:.4px}
+.ticker span{margin:0 22px;color:var(--gold2)}
+.ticker b{color:#fff}.ticker .up{color:var(--green)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{display:flex;align-items:center;gap:13px;padding:18px 18px 6px;max-width:1060px;margin:0 auto}
+.logo{width:48px;height:48px;border-radius:13px;background:linear-gradient(145deg,#ffe9a3,#d4af37 45%,#8a6a14);display:flex;align-items:center;justify-content:center;font-weight:900;color:#1a1200;font-size:20px;box-shadow:0 6px 22px #d4af3755}
+header h1{font-size:23px;letter-spacing:.5px}header h1 span{color:var(--gold2)}
+main{max-width:1060px;margin:0 auto;padding:14px 14px 50px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.card{border:1px solid #d4af3766;border-radius:19px;overflow:hidden;cursor:pointer;text-align:left;color:var(--text);font:inherit;padding:0;background:#071228;box-shadow:0 10px 28px #0009;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold2)}
+.art{height:128px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art .sym{position:relative;font-size:27px;white-space:nowrap;font-weight:900;letter-spacing:1px;text-shadow:0 4px 18px #000c}
+.gold{background:radial-gradient(300px 150px at 50% 0%,#ffe9a3,#b8860b 55%,#4a3200)}
+.gold .sym{color:#fff6d5}
+.crypto{background:radial-gradient(300px 150px at 50% 0%,#f7931a,#7a3c00 60%,#1c0e00)}
+.crypto .sym{color:#fff}
+.chart{background:linear-gradient(160deg,#063a8f,#04102e 70%)}
+.chart .sym{color:var(--green)}
+.deep{background:linear-gradient(160deg,#3d0a5e,#0a0628 70%)}
+.deep .sym{color:#e6c6ff}
+.ruby{background:linear-gradient(160deg,#7a0c1e,#1c0210 70%)}
+.ruby .sym{color:#ffd7dd}
+.name{padding:13px 15px 1px;font-size:16.5px;font-weight:800}
+.price{padding:2px 15px 15px;font-size:18px;white-space:nowrap;font-weight:900;color:var(--gold2)}
+.price s{color:#8fa3c8;font-size:14px;font-weight:700;margin-right:7px}
+.price .off{background:var(--green);color:#00260f;font-size:11.5px;padding:2px 7px;border-radius:20px;vertical-align:3px;margin-left:7px}
+section{margin-top:40px}
+section h2{font-size:18px;color:var(--gold2);margin-bottom:13px;letter-spacing:.5px}
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bcard{background:linear-gradient(150deg,#0b1e45,#050f28);border:1px solid #2a3f74;border-left:5px solid var(--bc);border-radius:13px;padding:17px 14px;color:#fff;font:inherit;font-weight:800;font-size:15.5px;cursor:pointer;text-align:left;display:flex;align-items:center;gap:10px}
+.bcard:hover{border-color:var(--bc)}
+.bdot{width:13px;height:13px;border-radius:50%;background:var(--bc);box-shadow:0 0 12px var(--bc);flex:none}
+footer{margin-top:44px;text-align:center;color:var(--muted);font-size:12.5px;line-height:1.8}
+.sheet{position:fixed;inset:0;background:rgba(0,0,10,.78);display:none;align-items:flex-end;justify-content:center;z-index:30}
+.sheet.open{display:flex}
+.panel{background:linear-gradient(180deg,#0a1c44,#040c24);width:100%;max-width:640px;max-height:94vh;overflow:auto;border-radius:22px 22px 0 0;padding:24px;border-top:3px solid var(--gold)}
+.panel h3{font-size:22px}
+.panel .p{font-size:27px;font-weight:900;color:var(--gold2);margin:7px 0 13px}
+.panel .p s{color:#8fa3c8;font-size:16px;margin-right:8px}
+.panel p,.panel li{color:var(--muted);line-height:1.65;font-size:14.5px}
+.panel ul{margin:9px 0 9px 19px}
+.close{float:right;background:none;border:1px solid #35508f;color:#fff;border-radius:9px;padding:7px 13px;cursor:pointer;font:inherit}
+.rules{margin-top:18px;border-top:1px solid #2a3f74;padding-top:16px}
+.rules h4{font-size:16px;margin-bottom:9px;color:var(--gold2)}
+.small{font-size:12.5px;color:var(--muted);margin-top:11px;line-height:1.65}
+.done{display:block;width:100%;margin-top:18px;padding:19px;border:none;border-radius:15px;background:linear-gradient(135deg,#ffe9a3,#d4af37);color:#1a1200;font-size:19px;font-weight:900;cursor:pointer;font-family:inherit;box-shadow:0 8px 24px #d4af3744}
+.enquirybox{display:none;margin-top:18px}
+.enquirybox.show{display:block}
+.enquirybox a{display:block;text-align:center;padding:21px 8px;border-radius:16px;font-size:21px;font-weight:900;text-decoration:none;font-family:inherit;letter-spacing:.4px;background:linear-gradient(135deg,#ffe9a3,#d4af37);color:#1a1200;box-shadow:0 8px 24px #d4af3744}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr 1fr}.bgrid{grid-template-columns:1fr 1fr 1fr 1fr}.art{height:150px}.art .sym{font-size:38px}.price{font-size:20px}}
+
+.card{transform-style:preserve-3d;background:linear-gradient(165deg,#0d2450,#050f28 60%)}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,233,163,.35) 48%,transparent 62%);pointer-events:none}
+.art .sym{text-shadow:0 2px 0 #00000088,0 6px 22px #000d,0 0 26px #ffe9a366}
+header h1{text-shadow:0 3px 14px #000c}
+.logo{box-shadow:0 8px 26px #d4af3766,inset 0 2px 3px #fff8}
+.panelbox{background:linear-gradient(160deg,#0b1e45,#050f28);border:1px solid #d4af3755;border-radius:18px;padding:20px;box-shadow:0 12px 32px #000a}
+.panelbox p,.panelbox li{color:var(--muted);line-height:1.65;font-size:14.5px}
+.panelbox ul{margin:8px 0 8px 19px}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.mcard{background:linear-gradient(160deg,#0d2450,#050f28);border:1px solid #2a3f74;border-radius:15px;padding:16px;box-shadow:0 8px 24px #0009}
+.mcard b{font-size:15.5px}.mcard .lvl{color:var(--green);font-weight:900;margin-top:6px;font-size:13.5px}
+.mcard .sub{color:var(--muted);font-size:12.5px;margin-top:3px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:9px 8px;border-bottom:1px solid #2a3f74;text-align:left;color:var(--muted)}
+th{color:var(--gold2)}
+label{display:block;margin:13px 0 5px;font-weight:700;font-size:14px}
+input,select{width:100%;padding:13px;border-radius:11px;border:1px solid #35508f;background:#04102e;color:#fff;font:inherit}
+.bigbtn{display:block;width:100%;margin-top:17px;padding:17px;border:none;border-radius:14px;background:linear-gradient(135deg,#ffe9a3,#d4af37);color:#1a1200;font-size:17px;font-weight:900;cursor:pointer;font-family:inherit;text-align:center;text-decoration:none}
+.robotfixed{position:fixed;right:10px;bottom:10px;z-index:20;width:104px;cursor:pointer;filter:drop-shadow(0 10px 22px #000c)}
+.robotfixed svg{width:100%;height:auto;animation:rahbarBob 2.2s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes rahbarBob{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-9px) rotate(1.2deg)}}
+.robotbubble{position:fixed;right:118px;bottom:26px;z-index:20;max-width:270px;background:linear-gradient(160deg,#0d2450,#050f28);border:1px solid var(--gold);border-radius:15px;padding:13px 15px;font-size:13.5px;line-height:1.55;display:none;box-shadow:0 12px 30px #000c}
+.robotbubble.show{display:block}
+@media(min-width:720px){.mgrid{grid-template-columns:1fr 1fr 1fr 1fr}.robotfixed{width:138px}.robotbubble{right:156px}}
+
+.robotpanel{position:fixed;right:10px;bottom:118px;z-index:25;width:min(380px,calc(100vw - 20px));max-height:78vh;overflow:auto;display:none;border-radius:22px;border:2px solid var(--gold);background:radial-gradient(420px 200px at 85% 0%,rgba(245,214,123,.35),transparent 60%),radial-gradient(360px 220px at 0% 30%,rgba(0,120,255,.35),transparent 60%),linear-gradient(165deg,#0d2450,#040c24 65%);box-shadow:0 24px 60px #000d;padding:18px}
+.robotpanel.show{display:block}
+.robotpanel h3{font-size:20px;color:var(--gold2);text-shadow:0 3px 14px #000}
+.robotpanel .greet{margin:8px 0 4px;font-size:15px;line-height:1.6;color:#fff}
+.robotpanel .sub2{font-size:12.5px;color:var(--muted);line-height:1.6}
+.robotpanel select{margin:10px 0}
+.chatlog{margin:12px 0;display:flex;flex-direction:column;gap:9px;max-height:240px;overflow:auto}
+.msg{padding:10px 13px;border-radius:15px;font-size:13.5px;line-height:1.6;max-width:92%}
+.msg.bot{background:linear-gradient(150deg,#123064,#071a3e);border:1px solid #d4af3766;align-self:flex-start}
+.msg.me{background:linear-gradient(135deg,#ffe9a3,#d4af37);color:#1a1200;align-self:flex-end;font-weight:700}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.quick button{background:#0b1e45;border:1px solid var(--gold);color:var(--gold2);border-radius:20px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.askrow{display:flex;gap:8px;margin-top:10px}
+.askrow input{flex:1}
+.askrow button{border:none;border-radius:11px;padding:0 16px;font:inherit;font-weight:900;cursor:pointer;background:linear-gradient(135deg,#ffe9a3,#d4af37);color:#1a1200}
+.askrow .mic{background:linear-gradient(135deg,#00e676,#007a3d);color:#00260f}
+.rplans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.rplan{background:linear-gradient(160deg,#0d2450,#050f28);border:1px solid #d4af3766;border-radius:15px;padding:14px;color:var(--text);font:inherit;cursor:pointer;text-align:left;box-shadow:0 8px 24px #0009}
+.rplan:hover{border-color:var(--gold2)}
+.rplan .rn{font-weight:800;font-size:14px}
+.rplan .rp{font-weight:900;font-size:17px;color:var(--gold2);margin-top:4px;white-space:nowrap}
+.rclose{float:right;background:none;border:1px solid #35508f;color:#fff;border-radius:9px;padding:6px 12px;cursor:pointer;font:inherit}
+@media(min-width:720px){.robotpanel{bottom:150px}}
+
+/* Hub original setup v5 */
+.card{background:#071a38;border:1px solid #d4af3755;border-radius:22px}
+.card .photo{width:100%;height:150px;object-fit:cover;display:block}
+.card .name{padding:16px 16px 2px;font-size:17px}
+.card .price{padding:4px 16px 4px;font-size:20px;color:#f5c542}
+.clickbtn{display:block;margin:12px 16px 18px;padding:15px;border-radius:14px;background:linear-gradient(135deg,#ffe9a3,#f0b90b);color:#1a1200;font-weight:900;font-size:16px;text-align:center}
+section h2{font-size:30px;color:#fff;font-family:Georgia,serif;display:flex;align-items:center;gap:16px}
+section h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#d4af37,transparent)}
+.secline{color:#b9c8e8;font-size:15px;line-height:1.55;margin:6px 0 16px}
+.secline b{color:#f5c542}
+.bcard{flex-direction:column;align-items:flex-start;gap:12px;padding:18px 16px}
+.bcard .bname{display:flex;align-items:center;gap:10px}
+.bcard .clickbtn{margin:0;width:100%;padding:12px;font-size:14.5px}
+.rplan{padding:0;overflow:hidden}
+.rplan .photo{width:100%;height:104px;object-fit:cover;display:block}
+.rplan .rn{padding:12px 14px 0}
+.rplan .rp{padding:2px 14px 0;color:#f5c542}
+.rplan .clickbtn{margin:10px 14px 14px;padding:12px;font-size:14.5px}
+@media(min-width:720px){.card .photo{height:175px}section h2{font-size:36px}}
+
+/* Market Board v7 */
+.mkboard{margin-top:6px}
+.mkroll{overflow:hidden;border:2px solid #d4af37;border-radius:20px;background:linear-gradient(160deg,#071a38,#02061a);box-shadow:0 14px 40px #000a;padding:14px 0}
+.mktrack{display:flex;gap:14px;width:max-content;animation:mkroll 55s linear infinite;padding:0 7px}
+.mkroll:hover .mktrack{animation-play-state:paused}
+@keyframes mkroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mkcard{min-width:158px;background:linear-gradient(165deg,#0d2450,#050f28);border:1px solid #d4af3766;border-radius:16px;padding:12px 14px}
+.mkex{display:inline-block;background:linear-gradient(135deg,#ffe9a3,#f0b90b);color:#1a1200;font-weight:900;font-size:11px;letter-spacing:1px;border-radius:7px;padding:3px 8px}
+.mkname{font-weight:900;font-size:15px;margin:8px 0 2px;color:#fff;white-space:nowrap}
+.spark{width:100%;height:34px;display:block;margin:4px 0}
+.mkprice{font-weight:900;font-size:19px;color:#f5c542;white-space:nowrap}
+.mkch{font-weight:800;font-size:12.5px;margin-top:2px;white-space:nowrap}
+.mkch.up{color:#00e676}.mkch.down{color:#ff5252}
+/* Rahbar naya v7 */
+.robotfixed{width:118px}
+.robotfixed img.rahbarimg{width:100%;height:auto;display:block;border-radius:26px;mix-blend-mode:screen;animation:rahbarDance 1.6s ease-in-out infinite;transform-origin:50% 92%}
+@keyframes rahbarDance{0%,100%{transform:translateY(0) rotate(-3deg)}25%{transform:translateY(-13px) rotate(2deg)}50%{transform:translateY(-4px) rotate(3.5deg)}75%{transform:translateY(-13px) rotate(-2deg)}}
+@media(min-width:720px){.robotfixed{width:158px}}
+.boostnotice{margin-top:8px;background:linear-gradient(160deg,#3a2a05,#0b1e45);border:2px solid var(--gold);border-radius:18px;padding:18px 20px;box-shadow:0 12px 32px #000a}
+.boostnotice strong{display:block;color:var(--gold2);font-size:21px;line-height:1.35}
+.boostnotice p{margin-top:8px;color:#fff;line-height:1.6;font-size:15px}
+.leadsection{margin-top:24px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-weight:600;line-height:1.5}
+.consent input{width:auto;margin-top:4px;flex:0 0 auto}
+.stopmsg{display:none;margin-top:14px;background:#3a0d0d;border:2px solid #ff5252;border-radius:14px;padding:12px 14px;line-height:1.55;color:#fff}
+.stopmsg.show{display:block}
+.plannedprice{display:block;margin-top:5px;color:#b9c8e8;font-size:12px;line-height:1.35;white-space:normal;font-weight:700}
+.disabledbtn{opacity:.72;cursor:not-allowed}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{min-width:0}
+.price{overflow-wrap:anywhere;white-space:normal}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
+<style>
+/* Rahbar khula chalta-firta v8 */
+.robotfixed{width:150px;background:transparent!important;border:none!important;box-shadow:none!important}
+.robotfixed img.rahbarimg{border-radius:0!important;mix-blend-mode:screen;animation:rahbarWalk 2.4s ease-in-out infinite}
+@keyframes rahbarWalk{0%,100%{transform:translate(0,0) rotate(-2.5deg)}25%{transform:translate(-14px,-12px) rotate(1.5deg)}50%{transform:translate(-26px,0) rotate(3deg)}75%{transform:translate(-13px,-12px) rotate(0deg)}}
+.robotfixed.talking img.rahbarimg{animation:rahbarTalk .45s ease-in-out infinite}
+@keyframes rahbarTalk{0%,100%{transform:translateY(0) rotate(-2deg) scale(1)}50%{transform:translateY(-8px) rotate(2.5deg) scale(1.045)}}
+</style>
+
+<style>
+/* Phase 1 v9 corrections */
+body{padding-bottom:132px}
+.mksrc{font-size:10.5px;line-height:1.35;color:#b9c7e8;margin-top:7px;white-space:normal}
+.mkcard{min-width:172px}
+.phase1banner{background:linear-gradient(135deg,#3a2a05,#071a38);border:2px solid #f5c542;border-radius:16px;padding:12px 14px;margin:10px 0;font-weight:800;line-height:1.5}
+.warnbox{background:#3a0d0d;border:2px solid #ff5252;border-radius:14px;padding:12px 14px;line-height:1.55;margin:10px 0}
+.okbox{background:#06351f;border:1px solid #00e676;border-radius:14px;padding:12px 14px;line-height:1.55;margin:10px 0}
+.panelbox{overflow-x:auto}table.map{width:100%;min-width:540px;border-collapse:collapse;font-size:12.5px;line-height:1.45}
+table.map th,table.map td{border:1px solid #35508f;padding:8px;vertical-align:top;word-break:break-word}
+table.map th{background:#0d2450;color:#ffe9a3;text-align:left}
+table.map a{color:#7fd4ff}
+.policybtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.policybtns a{background:#0d2450;border:1px solid #d4af37;color:#fff;border-radius:999px;padding:9px 13px;text-decoration:none;font-weight:800}
+.robotfixed{width:80px!important;right:4px!important;bottom:4px!important}
+@media(max-width:719px){main{padding-right:92px}}
+@keyframes rahbarWalk{0%,100%{transform:translate(0,0) rotate(-2deg)}25%{transform:translate(-6px,-8px) rotate(1deg)}50%{transform:translate(-10px,0) rotate(2deg)}75%{transform:translate(-5px,-8px) rotate(0deg)}}
+@media(min-width:720px){.robotfixed{width:138px!important}}
+</style>
+</head>
+<body>
+<div class="ticker"><div class="track" id="ticker"></div></div>
+<header><div class="logo">K1</div><h1>Kabir <span>One Bot</span></h1></header>
+<main>
+<section id="kenya-education-notice" class="boostnotice" aria-label="Kenya education only notice">
+<strong>Kenya Education Only — No Live Trading, No Payment, No Profit Promise</strong>
+<p>India registration, onboarding, payment, trading and ads are closed until applicable permission and written broker approval are received.</p>
+</section>
+<section id="kenya-checklist" class="leadsection">
+<h2>Kenya Broker Verification Checklist — Free Education Copy</h2>
+<div class="secline">Broker choose karne se pehle licence, deposit/withdrawal rules, risk warning aur support proof check karein. Ye education checklist hai; live trading, payment ya profit guarantee nahi hai.</div>
+<div class="panelbox">
+<form id="kenyaChecklistForm" novalidate>
+<input id="checklistStartedAt" name="started_at" type="hidden" value="">
+<div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label for="checklistCompany">Company</label><input id="checklistCompany" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+<label for="checklistName">Name *</label>
+<input id="checklistName" name="name" required autocomplete="name" placeholder="Your name">
+<label for="checklistContact">WhatsApp or Email *</label>
+<input id="checklistContact" name="contact" required autocomplete="email" placeholder="WhatsApp number with country code or email">
+<label for="checklistCountry">Country *</label>
+<select id="checklistCountry" name="country" required>
+<option value="">Please select</option>
+<option value="Kenya">Kenya</option>
+<option value="Other">Other</option>
+<option value="India">India — closed</option>
+</select>
+<label for="checklistInterest">Interest *</label>
+<select id="checklistInterest" name="interest" required>
+<option value="">Please select</option>
+<option>Broker verification</option>
+<option>Risk discipline</option>
+<option>Partner waitlist</option>
+</select>
+<label class="consent" for="checklistConsent"><input id="checklistConsent" name="consent" type="checkbox" required><span>I agree this is education only — no live trading, payment, account opening, tip, or profit promise.</span></label>
+<button class="bigbtn" id="checklistSubmit" type="submit">Free Checklist Bhejo</button>
+<p><b>No payment. No live account opening. No profit promise.</b></p>
+<p>Button dabane par aapki entry Kabir One Bot server record mein save hogi aur screen par reference ID milega. Checklist ke 6 verification steps aur red flags is page par neeche turant padh sakte hain; support team aapke diye contact par copy bhejegi. Automatic email/WhatsApp delivery ka daava nahi hai.</p>
+<p id="checklistStop" class="stopmsg" role="alert">Stop: India ke liye Kabir One Bot registration, onboarding, payment, trading aur ads closed hain. Is form se India enquiry submit nahi hogi.</p>
+<p id="checklistMsg" style="margin-top:10px"></p>
+<p><a href="#free-checklist">Checklist ke 6 verification steps aur red flags neeche padhein</a> · Support: <a href="mailto:support@kabirgrowthformula.com">support@kabirgrowthformula.com</a> · <a href="mailto:info@kabirgrowthformula.com">info@kabirgrowthformula.com</a></p>
+</form>
+</div>
+</section>
+<section class="mkboard"><h2>Share Market — A to Z</h2><div class="secline">NSE · BSE · MCX · Forex · Crypto — har market ka chart ek board par. <b>Last Close · 11 Dec 2026</b></div><div class="secline">Data source: exchange last-close records (NSE/BSE/MCX/Forex/Crypto) · Status: <b>Delayed / Last Close — not live</b> · Last Updated: 11 Dec 2026 (market close). Live feed server phase mein aayega; tab tak jhootha LIVE nahi dikhega.</div>
+<div class="mkroll"><div class="mktrack"><div class="mkcard"><div class="mkex">NSE</div><div class="mkname">NIFTY 50</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,23 13,22 26,17 39,15 52,15 65,12 78,11 91,6 104,4" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">25,921.80</div><div class="mkch up">▲ +0.79% · Close</div><div class="mksrc">Source: NSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">NSE</div><div class="mkname">BANK NIFTY</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,26 13,24 26,19 39,18 52,15 65,15 78,13 91,8 104,7" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">64,552.90</div><div class="mkch up">▲ +1.07% · Close</div><div class="mksrc">Source: NSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">BSE</div><div class="mkname">SENSEX</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,24 13,21 26,16 39,16 52,15 65,13 78,10 91,5 104,5" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">84,605.19</div><div class="mkch up">▲ +0.91% · Close</div><div class="mksrc">Source: BSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">MCX</div><div class="mkname">MCX GOLD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,8 13,8 26,9 39,9 52,9 65,9 78,9 91,10 104,10" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">₹1,27,950</div><div class="mkch down">▼ -0.32% · Close</div><div class="mksrc">Source: MCX last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">MCX</div><div class="mkname">MCX CRUDE</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,11 13,15 26,16 39,17 52,19 65,22 78,26 91,27 104,28" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">₹7,214</div><div class="mkch down">▼ -5.24% · Close</div><div class="mksrc">Source: MCX last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">XAUUSD GOLD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,23 13,22 26,17 39,15 52,15 65,12 78,11 91,6 104,4" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$3,729.73</div><div class="mkch up">▲ +1.28% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">WTI CRUDE</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,12 13,14 26,15 39,18 52,19 65,23 78,25 91,26 104,29" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$76.37</div><div class="mkch down">▼ -5.56% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">EUR/USD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,24 13,21 26,16 39,16 52,15 65,13 78,10 91,5 104,5" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">1.07818</div><div class="mkch up">▲ +0.19% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">GBP/USD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,22 13,18 26,13 39,9 52,5 65,3 78,3 91,3 104,3" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">1.29177</div><div class="mkch up">▲ +0.08% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">USD/JPY</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,11 13,15 26,16 39,17 52,19 65,22 78,26 91,27 104,28" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">161.361</div><div class="mkch down">▼ -0.13% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">CRYPTO</div><div class="mkname">BITCOIN BTC</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,9 13,12 26,13 39,15 52,19 65,20 78,23 91,24 104,26" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$46,801</div><div class="mkch down">▼ -1.57% · Close</div><div class="mksrc">Source: Crypto last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">CRYPTO</div><div class="mkname">ETHEREUM ETH</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,12 13,14 26,15 39,18 52,19 65,23 78,25 91,26 104,29" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$1,441.14</div><div class="mkch down">▼ -1.30% · Close</div><div class="mksrc">Source: Crypto last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">NSE</div><div class="mkname">NIFTY 50</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,23 13,22 26,17 39,15 52,15 65,12 78,11 91,6 104,4" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">25,921.80</div><div class="mkch up">▲ +0.79% · Close</div><div class="mksrc">Source: NSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">NSE</div><div class="mkname">BANK NIFTY</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,26 13,24 26,19 39,18 52,15 65,15 78,13 91,8 104,7" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">64,552.90</div><div class="mkch up">▲ +1.07% · Close</div><div class="mksrc">Source: NSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">BSE</div><div class="mkname">SENSEX</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,24 13,21 26,16 39,16 52,15 65,13 78,10 91,5 104,5" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">84,605.19</div><div class="mkch up">▲ +0.91% · Close</div><div class="mksrc">Source: BSE last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">MCX</div><div class="mkname">MCX GOLD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,8 13,8 26,9 39,9 52,9 65,9 78,9 91,10 104,10" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">₹1,27,950</div><div class="mkch down">▼ -0.32% · Close</div><div class="mksrc">Source: MCX last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">MCX</div><div class="mkname">MCX CRUDE</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,11 13,15 26,16 39,17 52,19 65,22 78,26 91,27 104,28" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">₹7,214</div><div class="mkch down">▼ -5.24% · Close</div><div class="mksrc">Source: MCX last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">XAUUSD GOLD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,23 13,22 26,17 39,15 52,15 65,12 78,11 91,6 104,4" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$3,729.73</div><div class="mkch up">▲ +1.28% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">WTI CRUDE</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,12 13,14 26,15 39,18 52,19 65,23 78,25 91,26 104,29" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$76.37</div><div class="mkch down">▼ -5.56% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">EUR/USD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,24 13,21 26,16 39,16 52,15 65,13 78,10 91,5 104,5" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">1.07818</div><div class="mkch up">▲ +0.19% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">GBP/USD</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="24" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="9.5" y1="20" x2="9.5" y2="37" stroke="#00e676" stroke-width="1.6"/><rect x="24" y="21" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="27.5" y1="17" x2="27.5" y2="34" stroke="#00e676" stroke-width="1.6"/><rect x="42" y="18" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="45.5" y1="14" x2="45.5" y2="31" stroke="#00e676" stroke-width="1.6"/><rect x="60" y="15" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="63.5" y1="11" x2="63.5" y2="28" stroke="#00e676" stroke-width="1.6"/><rect x="78" y="12" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="81.5" y1="8" x2="81.5" y2="25" stroke="#00e676" stroke-width="1.6"/><rect x="96" y="9" width="7" height="9" rx="1" fill="#00e676" opacity=".85"/><line x1="99.5" y1="5" x2="99.5" y2="22" stroke="#00e676" stroke-width="1.6"/><polyline points="0,22 13,18 26,13 39,9 52,5 65,3 78,3 91,3 104,3" fill="none" stroke="#00e676" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">1.29177</div><div class="mkch up">▲ +0.08% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">FOREX</div><div class="mkname">USD/JPY</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,11 13,15 26,16 39,17 52,19 65,22 78,26 91,27 104,28" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">161.361</div><div class="mkch down">▼ -0.13% · Close</div><div class="mksrc">Source: Forex last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">CRYPTO</div><div class="mkname">BITCOIN BTC</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,9 13,12 26,13 39,15 52,19 65,20 78,23 91,24 104,26" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$46,801</div><div class="mkch down">▼ -1.57% · Close</div><div class="mksrc">Source: Crypto last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div><div class="mkcard"><div class="mkex">CRYPTO</div><div class="mkname">ETHEREUM ETH</div><svg viewBox="0 0 104 34" class="spark"><rect x="6" y="8" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="9.5" y1="4" x2="9.5" y2="21" stroke="#ff5252" stroke-width="1.6"/><rect x="24" y="11" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="27.5" y1="7" x2="27.5" y2="24" stroke="#ff5252" stroke-width="1.6"/><rect x="42" y="14" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="45.5" y1="10" x2="45.5" y2="27" stroke="#ff5252" stroke-width="1.6"/><rect x="60" y="17" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="63.5" y1="13" x2="63.5" y2="30" stroke="#ff5252" stroke-width="1.6"/><rect x="78" y="20" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="81.5" y1="16" x2="81.5" y2="33" stroke="#ff5252" stroke-width="1.6"/><rect x="96" y="23" width="7" height="9" rx="1" fill="#ff5252" opacity=".85"/><line x1="99.5" y1="19" x2="99.5" y2="36" stroke="#ff5252" stroke-width="1.6"/><polyline points="0,12 13,14 26,15 39,18 52,19 65,23 78,25 91,26 104,29" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linejoin="round"/></svg><div class="mkprice">$1,441.14</div><div class="mkch down">▼ -1.30% · Close</div><div class="mksrc">Source: Crypto last-close record<br>Status: Delayed / Closing — not live<br>Last Updated: 11 Dec 2026 (market close)</div></div></div></div></section>
+
+<section style="margin-top:8px"><h2>Bot Plans — Planned / Waitlist</h2><div class="secline">Planned education and discipline plans only. <b>Planned price — payment/activation not live.</b> Enquiry/waitlist ke liye upar wala form use karein. <b>6 item</b></div><div class="grid" id="products"></div></section>
+
+<section><h2>Forex Brokers</h2><div class="secline">25 Forex broker — <b>external links only</b>. Ye approved brokers nahi hain aur recommendation nahi hai. <b>25 item</b><br><b>Connection Opening Soon:</b> broker connection, deposit and auto-trade are NOT live yet. India is blocked until applicable permission and written broker approval are received; your money always stays in your own broker account.</div><div class="bgrid">
+<button class="bcard" style="--bc:#0b3d91" data-url="https://www.xm.com/" data-name="XM"><span class="bname"><span class="bdot"></span>XM</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#e8b400" data-url="https://www.exness.com/" data-name="Exness"><span class="bname"><span class="bdot"></span>Exness</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0a7a42" data-url="https://www.icmarkets.com/" data-name="IC Markets"><span class="bname"><span class="bdot"></span>IC Markets</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#c8102e" data-url="https://pepperstone.com/" data-name="Pepperstone"><span class="bname"><span class="bdot"></span>Pepperstone</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0057b8" data-url="https://www.fxcm.com/" data-name="FXCM"><span class="bname"><span class="bdot"></span>FXCM</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00a19a" data-url="https://www.oanda.com/" data-name="OANDA"><span class="bname"><span class="bdot"></span>OANDA</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#d22630" data-url="https://www.ig.com/" data-name="IG Group"><span class="bname"><span class="bdot"></span>IG Group</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#003da5" data-url="https://www.cmcmarkets.com/" data-name="CMC Markets"><span class="bname"><span class="bdot"></span>CMC Markets</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#002b49" data-url="https://www.saxobank.com/" data-name="Saxo Bank"><span class="bname"><span class="bdot"></span>Saxo Bank</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#d71e27" data-url="https://www.interactivebrokers.com/" data-name="Interactive Brokers"><span class="bname"><span class="bdot"></span>Interactive Brokers</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00b2a9" data-url="https://www.avatrade.com/" data-name="AvaTrade"><span class="bname"><span class="bdot"></span>AvaTrade</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#f26522" data-url="https://fbs.com/" data-name="FBS"><span class="bname"><span class="bdot"></span>FBS</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00c2a8" data-url="https://www.octa.com/" data-name="Octa"><span class="bname"><span class="bdot"></span>Octa</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#e31837" data-url="https://www.hfm.com/" data-name="HFM"><span class="bname"><span class="bdot"></span>HFM</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#005eb8" data-url="https://www.tickmill.com/" data-name="Tickmill"><span class="bname"><span class="bdot"></span>Tickmill</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0033a0" data-url="https://admiralmarkets.com/" data-name="Admiral Markets"><span class="bname"><span class="bdot"></span>Admiral Markets</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00d084" data-url="https://www.eightcap.com/" data-name="Eightcap"><span class="bname"><span class="bdot"></span>Eightcap</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#ff5a00" data-url="https://www.vantagemarkets.com/" data-name="Vantage"><span class="bname"><span class="bdot"></span>Vantage</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0057ff" data-url="https://www.fpmarkets.com/" data-name="FP Markets"><span class="bname"><span class="bdot"></span>FP Markets</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00a651" data-url="https://roboforex.com/" data-name="RoboForex"><span class="bname"><span class="bdot"></span>RoboForex</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#ff444f" data-url="https://deriv.com/" data-name="Deriv"><span class="bname"><span class="bdot"></span>Deriv</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00b0b9" data-url="https://www.fxtm.com/" data-name="FXTM"><span class="bname"><span class="bdot"></span>FXTM</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#7ab929" data-url="https://www.alpari.com/" data-name="Alpari"><span class="bname"><span class="bdot"></span>Alpari</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#e2001a" data-url="https://www.swissquote.com/" data-name="Swissquote"><span class="bname"><span class="bdot"></span>Swissquote</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0038a8" data-url="https://www.plus500.com/" data-name="Plus500"><span class="bname"><span class="bdot"></span>Plus500</span><span class="clickbtn">Click Karein</span></button>
+</div></section>
+
+<section><h2>Crypto Exchanges</h2><div class="secline">16 Crypto exchange — <b>external links only</b>. Ye approved exchanges nahi hain aur recommendation nahi hai. <b>16 item</b><br><b>Connection Opening Soon:</b> exchange connection, deposit and auto-trade are NOT live yet. India is blocked until applicable permission and written broker approval are received; your money always stays in your own exchange account.</div><div class="bgrid">
+<button class="bcard" style="--bc:#f0b90b" data-url="https://www.binance.com/" data-name="Binance"><span class="bname"><span class="bdot"></span>Binance</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#f7a600" data-url="https://www.bybit.com/" data-name="Bybit"><span class="bname"><span class="bdot"></span>Bybit</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#ffffff" data-url="https://www.okx.com/" data-name="OKX"><span class="bname"><span class="bdot"></span>OKX</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#0052ff" data-url="https://www.coinbase.com/" data-name="Coinbase"><span class="bname"><span class="bdot"></span>Coinbase</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#5741d9" data-url="https://www.kraken.com/" data-name="Kraken"><span class="bname"><span class="bdot"></span>Kraken</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#24ae8f" data-url="https://www.kucoin.com/" data-name="KuCoin"><span class="bname"><span class="bdot"></span>KuCoin</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00f0ff" data-url="https://www.bitget.com/" data-name="Bitget"><span class="bname"><span class="bdot"></span>Bitget</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#2354e6" data-url="https://www.gate.io/" data-name="Gate.io"><span class="bname"><span class="bdot"></span>Gate.io</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00b897" data-url="https://www.mexc.com/" data-name="MEXC"><span class="bname"><span class="bdot"></span>MEXC</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#1b5af9" data-url="https://www.htx.com/" data-name="HTX"><span class="bname"><span class="bdot"></span>HTX</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#16b157" data-url="https://www.bitfinex.com/" data-name="Bitfinex"><span class="bname"><span class="bdot"></span>Bitfinex</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#002d74" data-url="https://crypto.com/exchange" data-name="Crypto.com Exchange"><span class="bname"><span class="bdot"></span>Crypto.com Exchange</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#245bdb" data-url="https://bingx.com/" data-name="BingX"><span class="bname"><span class="bdot"></span>BingX</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#4daa50" data-url="https://www.deribit.com/" data-name="Deribit"><span class="bname"><span class="bdot"></span>Deribit</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00c853" data-url="https://www.bitstamp.net/" data-name="Bitstamp"><span class="bname"><span class="bdot"></span>Bitstamp</span><span class="clickbtn">Click Karein</span></button>
+<button class="bcard" style="--bc:#00dcfa" data-url="https://www.gemini.com/" data-name="Gemini"><span class="bname"><span class="bdot"></span>Gemini</span><span class="clickbtn">Click Karein</span></button>
+</div></section>
+
+
+<section><h2>Market Wall</h2><div class="secline">Har market ka level board ek screen par. <b>8 item</b></div><div class="mgrid">
+<div class="mcard"><b>BANK NIFTY</b><div class="lvl">▲ UP LEVEL · DOWN LEVEL</div><div class="sub">Objective · Risk · Record</div></div>
+<div class="mcard"><b>SENSEX</b><div class="lvl">● WAIT</div><div class="sub">Objective · Risk · Record</div></div>
+<div class="mcard"><b>NIFTY</b><div class="lvl">▼ DOWN LEVEL · UP LEVEL</div><div class="sub">Objective · Risk · Record</div></div>
+<div class="mcard"><b>MCX GOLD</b><div class="lvl">▲ UP LEVEL · DOWN LEVEL</div><div class="sub">Objective · Risk · Record</div></div>
+<div class="mcard"><b>CRUDE OIL</b><div class="lvl">● WAIT</div><div class="sub">Objective · Risk · Record</div></div>
+<div class="mcard"><b>FOREX GOLD</b><div class="lvl">▲ UP LEVEL · DOWN LEVEL</div><div class="sub">XAUUSD · Objective · Risk</div></div>
+<div class="mcard"><b>BITCOIN</b><div class="lvl">▼ DOWN LEVEL · UP LEVEL</div><div class="sub">Crypto · Objective · Risk</div></div>
+<div class="mcard"><b>ETHEREUM</b><div class="lvl">▲ UP LEVEL · DOWN LEVEL</div><div class="sub">Crypto · Objective · Risk</div></div>
+</div></section>
+
+<section><h2>Every Market, One Screen</h2><div class="secline">Gold, Crude, Forex, Crypto — sab ek jagah. <b>8 item</b></div><div class="mgrid">
+<div class="mcard"><b>Bank Nifty · Nifty · F&amp;O</b><div class="sub">9:20 AM – 3:10 PM IST</div></div>
+<div class="mcard"><b>Gold · Crude Oil</b><div class="sub">MCX · 9:15 AM – 11:15 PM IST</div></div>
+<div class="mcard"><b>Forex Pairs A-to-Z</b><div class="sub">Major · Minor · Exotic</div></div>
+<div class="mcard"><b>Crypto Board</b><div class="sub">24×7</div></div>
+<div class="mcard"><b>Gold · Silver</b><div class="sub">Metals</div></div>
+<div class="mcard"><b>Crude · Natural Gas</b><div class="sub">Energy</div></div>
+<div class="mcard"><b>World Indices</b><div class="sub">Global index boards</div></div>
+<div class="mcard"><b>International Stocks</b><div class="sub">Company share categories</div></div>
+</div></section>
+
+<section><h2>Level Board</h2><div class="secline">UP LEVEL, DOWN LEVEL, Objective aur Risk saath-saath. <b>1 board</b></div><div class="panelbox">
+<table><tr><th>Market</th><th>Record</th><th>Reason</th><th>Risk Guard</th></tr>
+<tr><td>Indian F&amp;O</td><td>WAIT</td><td>Close not confirmed</td><td>Daily risk limit</td></tr>
+<tr><td>MCX Gold / Crude</td><td>UP LEVEL</td><td>Sweep + OB + Close above</td><td>Objective + Risk together</td></tr>
+<tr><td>Forex Gold</td><td>DOWN LEVEL</td><td>Sweep + OB + Close below</td><td>Objective + Risk together</td></tr>
+<tr><td>Crypto</td><td>WAIT</td><td>Setup incomplete</td><td>Quantity by risk calculation</td></tr></table>
+<ul><li><b>01</b> Candle must close — no record on an incomplete candle.</li>
+<li><b>02</b> Three conditions — liquidity sweep, order block, CPR/Pivot close.</li>
+<li><b>03</b> The Risk Level always appears with the Objective.</li>
+<li><b>04</b> WAIT is also an answer — no forced record.</li></ul>
+</div></section>
+
+<section><h2>Kabir Levels</h2><div class="secline">Din mein 2–4 baar level update. <b>3 item</b></div><div class="mgrid">
+<div class="mcard"><b>Level Column — Slot 1</b><div class="sub">Morning update</div></div>
+<div class="mcard"><b>Level Column — Slot 2</b><div class="sub">Afternoon update</div></div>
+<div class="mcard"><b>Level Column — Slot 3–4</b><div class="sub">Evening update</div></div>
+</div></section>
+
+<section><h2>Kabir One Terminal</h2><div class="secline">Paper order panel — discipline ke saath practice. <b>1 terminal</b></div><div class="panelbox">
+<p>Paper Order Panel — virtual practice. Capital use 15% to 25%, risk 4%, objective 7%, maximum exposure 25%.</p>
+<label>Symbol</label><select id="tSym"><option>XAUUSD</option><option>EURUSD</option><option>GBPUSD</option><option>USDJPY</option><option>Bitcoin</option><option>Ethereum</option><option>Bank Nifty</option><option>Nifty</option><option>MCX Gold</option><option>Crude Oil</option></select>
+<label>Direction</label><select id="tDir"><option>UP LEVEL</option><option>DOWN LEVEL</option></select>
+<label>Your capital</label><input id="tCap" type="number" placeholder="100000">
+<label>Capital per trade (25% cap)</label><select id="tPct"><option value="10">10%</option><option value="15">15%</option><option value="25">25%</option><option value="30">30% — cap se bahar (test)</option></select><p class="small">25% cap ka maksad: ek saath kul exposure capital ke 25% se zyada kabhi nahi — discipline suraksha. Cap se bahar order <b>BLOCK / WAIT</b> hoga. <b>4% Bot Risk</b> = asal discipline per-trade adhiktam (₹10 lakh par ₹40,000). <b>1% League Risk</b> = paper league cap (₹10 lakh virtual par ₹10,000) taaki rank discipline par mile.</p>
+<button class="bigbtn" onclick="paperOrder()">Place Paper Order</button>
+<p id="tMsg" style="margin-top:12px"></p><div id="paperBox" style="margin-top:14px"></div>
+</div></section>
+
+<section><h2>Discipline Settings</h2><div class="secline">Risk 4%, objective 7%, capital limit pakki. <b>1 setup</b></div><div class="panelbox">
+<ul><li>Risk per trade: <b>4%</b></li><li>Profit objective: <b>7%</b></li>
+<li>Capital use: <b>15% or 25%</b></li><li>Maximum exposure: <b>25%</b></li>
+<li>Trades per day: <b>4 or 8</b></li><li>Out-of-limit setups are blocked — WAIT.</li></ul>
+</div></section>
+
+<section><h2>Discipline Rank</h2><div class="secline">Virtual balance league — discipline par rank. <b>2 item</b></div><div class="mgrid">
+<div class="mcard"><b>₹10 Lakh Virtual Balance</b><div class="sub">Risk per trade capped at 1%, day ends at 2% loss.</div></div>
+<div class="mcard"><b>₹25 Lakh Virtual Balance</b><div class="sub">Risk per trade capped at 1%, day ends at 2% loss.</div></div>
+</div></section>
+
+<section id="risk-definitions"><h2>Risk Definitions — Alag-Alag Matlab</h2><div class="secline">Har percent ka matlab alag hai. Objective lakshya hai, guaranteed profit nahi.</div><div class="panelbox">
+<table class="map"><tr><th>Niyam</th><th>Definition</th><th>₹10,00,000 capital par udaharan</th></tr>
+<tr><td><b>4% Bot Risk</b></td><td>Bot discipline mein ek trade par adhiktam risk seema, kul capital ke hisaab se. User kam kar sakta hai, isse zyada nahi.</td><td>4% × ₹10,00,000 = <b>₹40,000</b> adhiktam risk seema</td></tr>
+<tr><td><b>1% League Risk</b></td><td>Sirf paper league (₹10 lakh / ₹25 lakh virtual) ka sakht cap, taaki rank discipline par mile, munafe par nahi.</td><td>1% × ₹10,00,000 virtual = <b>₹10,000</b></td></tr>
+<tr><td><b>25% Maximum Exposure</b></td><td>Ek saath kul capital-use ki upari seema. Isse bahar setup BLOCK / WAIT hoga.</td><td>25% × ₹10,00,000 = <b>₹2,50,000</b> se zyada exposure nahi</td></tr>
+<tr><td><b>15% / 25% Capital Use</b></td><td>Ek trade mein capital ka kitna hissa use hoga, ye chunav hai; 25% cap se bahar nahi ja sakta.</td><td>15% = ₹1,50,000 · 25% = ₹2,50,000</td></tr>
+<tr><td><b>7% Objective</b></td><td>Discipline ka munafa lakshya (objective level), kul capital ke hisaab se. Ye lakshya hai, vaada ya guarantee bilkul nahi; loss bhi sambhav hai.</td><td>7% = <b>₹70,000</b> objective</td></tr></table>
+<p><b>Sach ghoshna:</b> Profit aur loss dono sambhav hain. Koi profit guaranteed nahi hai. Paper trading virtual hai, asal paisa nahi lagta.</p>
+</div></section>
+<section id="partner-policy"><h2>Partner Programme — Waitlist Only</h2><div class="secline">Partner programme abhi live nahi hai. <b>Sirf waitlist interest liya ja raha hai.</b></div><div class="panelbox">
+<p><b>Waitlist shartein:</b></p><ul>
+<li>40% commission sirf tab lagu hoga jab programme officially live ho, aur sirf us live programme ke <b>confirmed + settled payment</b> par.</li>
+<li>Abhi referral link, referral earning, commission earning ya partner payment active nahi hai.</li>
+<li>Click, enquiry, registration ya waitlist join karne par koi commission nahi banta.</li>
+<li>Eligible desh sirf wahi hoga jahan seva kanoonan di ja sakti hai. India registration, onboarding, payment, trading aur ads closed hain.</li>
+<li>Refund par, jab programme live hoga, sambandhit commission kata / adjust hoga.</li>
+<li><b>No income guarantee.</b> Partner waitlist interest ke liye upar form mein “Partner waitlist” chunein, ya info@kabirgrowthformula.com par likhein.</li></ul>
+</div></section>
+
+<section><h2>Website + Web-App Demo + APK Test Pending</h2><div class="secline">Website aur web-app demo uplabdh hai. <b>Native/ready app ka daava nahi hai.</b></div><div class="panelbox">
+<p>Ye page website / web-app demo ke roop mein chalta hai. APK package maujood hai, lekin <b>phone install test abhi pending hai</b>; isliye is preview mein APK download nahi diya gaya hai aur ready/native app ka daava nahi kiya ja raha.</p>
+<button class="bigbtn disabledbtn" type="button" disabled>APK Download — Phone Install Test Pending</button>
+<p>Test pass hone aur Kabir ki haan ke baad hi download path public kiya jayega. Support: support@kabirgrowthformula.com · info@kabirgrowthformula.com</p>
+</div></section>
+
+<section><h2>Ambulance Service</h2><div class="secline">Ambulance number list, search ke saath. <b>196 entries</b> — sab ⚠ UNVERIFIED, official verification pending</div><div class="panelbox"><div class="warnbox"><b>⚠ WARNING — UNVERIFIED NUMBERS:</b> Neeche diye sabhi number abhi official source se verified ghoshit nahi hain. Har number ke saath <b>⚠ UNVERIFIED</b> likha hai. Emergency mein pehle apne sthaniya official emergency number par sampark karein. Kabir One Bot ambulance uplabdhata ki guarantee nahi deta; seva sthaniya provider par nirbhar hai.</div>
+<div class="okbox"><b>Verified numbers:</b> Abhi koi number verified ghoshit nahi hai — official verification pending hai. Jo verify hoga wahi yahan alag se Verified likhkar dikhega, bina saboot koi number verified nahi likha jayega.</div>
+<p><b>Free assistance facility.</b> Hospital Near Me / Ambulance Near Me button Google Maps search kholta hai; hospital/ambulance ki uplabdhata wahan ke sthaniya record par nirbhar hai, hamari guarantee nahi.</p>
+<label>Search country</label><input id="ambSearch" placeholder="Country name">
+<label>Country</label><select id="ambCountry" size="6"><option value="Afghanistan">Afghanistan — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Albania">Albania — Ambulance 127 / 112 mobile ⚠ UNVERIFIED</option>
+<option value="Algeria">Algeria — Ambulance 14 ⚠ UNVERIFIED</option>
+<option value="Andorra">Andorra — Ambulance 116 ⚠ UNVERIFIED</option>
+<option value="Angola">Angola — Ambulance 112 / 116 ⚠ UNVERIFIED</option>
+<option value="Antigua and Barbuda">Antigua and Barbuda — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Argentina">Argentina — Ambulance 107 ⚠ UNVERIFIED</option>
+<option value="Armenia">Armenia — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="Australia">Australia — Ambulance 000 ⚠ UNVERIFIED</option>
+<option value="Austria">Austria — Ambulance 144 ⚠ UNVERIFIED</option>
+<option value="Azerbaijan">Azerbaijan — Ambulance 103 / 112 ⚠ UNVERIFIED</option>
+<option value="Bahamas">Bahamas — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Bahrain">Bahrain — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Bangladesh">Bangladesh — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Barbados">Barbados — Ambulance 511 ⚠ UNVERIFIED</option>
+<option value="Belarus">Belarus — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="Belgium">Belgium — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Belize">Belize — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Benin">Benin — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Bhutan">Bhutan — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Bolivia">Bolivia — Ambulance 118 ⚠ UNVERIFIED</option>
+<option value="Bosnia and Herzegovina">Bosnia and Herzegovina — Ambulance 124 ⚠ UNVERIFIED</option>
+<option value="Botswana">Botswana — Ambulance 997 ⚠ UNVERIFIED</option>
+<option value="Brazil">Brazil — Ambulance 192 ⚠ UNVERIFIED</option>
+<option value="Brunei">Brunei — Ambulance 991 ⚠ UNVERIFIED</option>
+<option value="Bulgaria">Bulgaria — Ambulance 150 / 112 ⚠ UNVERIFIED</option>
+<option value="Burkina Faso">Burkina Faso — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Burundi">Burundi — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Cabo Verde">Cabo Verde — Ambulance 130 ⚠ UNVERIFIED</option>
+<option value="Cambodia">Cambodia — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="Cameroon">Cameroon — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="Canada">Canada — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Central African Republic">Central African Republic — Ambulance 1220 ⚠ UNVERIFIED</option>
+<option value="Chad">Chad — Ambulance 2251-4242 ⚠ UNVERIFIED</option>
+<option value="Chile">Chile — Ambulance 131 ⚠ UNVERIFIED</option>
+<option value="China">China — Ambulance 120 ⚠ UNVERIFIED</option>
+<option value="Colombia">Colombia — Ambulance 125 ⚠ UNVERIFIED</option>
+<option value="Comoros">Comoros — Ambulance 772-03-73 ⚠ UNVERIFIED</option>
+<option value="Congo (DRC)">Congo (DRC) — Ambulance verify pending ⚠ UNVERIFIED</option>
+<option value="Congo (Republic)">Congo (Republic) — Ambulance verify pending ⚠ UNVERIFIED</option>
+<option value="Costa Rica">Costa Rica — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Croatia">Croatia — Ambulance 194 / 112 ⚠ UNVERIFIED</option>
+<option value="Cuba">Cuba — Ambulance 104 ⚠ UNVERIFIED</option>
+<option value="Cyprus">Cyprus — Ambulance 112 / 199 ⚠ UNVERIFIED</option>
+<option value="Czech Republic">Czech Republic — Ambulance 155 / 112 ⚠ UNVERIFIED</option>
+<option value="Côte d&#x27;Ivoire">Côte d&#x27;Ivoire — Ambulance 185 ⚠ UNVERIFIED</option>
+<option value="Denmark">Denmark — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Djibouti">Djibouti — Ambulance 19 ⚠ UNVERIFIED</option>
+<option value="Dominica">Dominica — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Dominican Republic">Dominican Republic — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Ecuador">Ecuador — Ambulance 131 ⚠ UNVERIFIED</option>
+<option value="Egypt">Egypt — Ambulance 123 ⚠ UNVERIFIED</option>
+<option value="El Salvador">El Salvador — Ambulance 132 ⚠ UNVERIFIED</option>
+<option value="Equatorial Guinea">Equatorial Guinea — Ambulance 115 ⚠ UNVERIFIED</option>
+<option value="Eritrea">Eritrea — Ambulance 114 ⚠ UNVERIFIED</option>
+<option value="Estonia">Estonia — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Eswatini">Eswatini — Ambulance 977 ⚠ UNVERIFIED</option>
+<option value="Ethiopia">Ethiopia — Ambulance 907 ⚠ UNVERIFIED</option>
+<option value="Fiji">Fiji — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Finland">Finland — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="France">France — Ambulance 15 / 112 ⚠ UNVERIFIED</option>
+<option value="Gabon">Gabon — Ambulance 1300 ⚠ UNVERIFIED</option>
+<option value="Gambia">Gambia — Ambulance 116 ⚠ UNVERIFIED</option>
+<option value="Georgia">Georgia — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Germany">Germany — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Ghana">Ghana — Ambulance 193 ⚠ UNVERIFIED</option>
+<option value="Greece">Greece — Ambulance 166 / 112 ⚠ UNVERIFIED</option>
+<option value="Grenada">Grenada — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Guatemala">Guatemala — Ambulance 122 / 123 ⚠ UNVERIFIED</option>
+<option value="Guinea">Guinea — Ambulance 18 ⚠ UNVERIFIED</option>
+<option value="Guinea-Bissau">Guinea-Bissau — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="Guyana">Guyana — Ambulance 913 ⚠ UNVERIFIED</option>
+<option value="Haiti">Haiti — Ambulance 116 ⚠ UNVERIFIED</option>
+<option value="Honduras">Honduras — Ambulance 195 ⚠ UNVERIFIED</option>
+<option value="Hungary">Hungary — Ambulance 104 / 112 ⚠ UNVERIFIED</option>
+<option value="Iceland">Iceland — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="India" selected>India — Ambulance 108 / 112 ⚠ UNVERIFIED</option>
+<option value="Indonesia">Indonesia — Ambulance 118 / 119 ⚠ UNVERIFIED</option>
+<option value="Iran">Iran — Ambulance 115 ⚠ UNVERIFIED</option>
+<option value="Iraq">Iraq — Ambulance 122 ⚠ UNVERIFIED</option>
+<option value="Ireland">Ireland — Ambulance 112 / 999 ⚠ UNVERIFIED</option>
+<option value="Israel">Israel — Ambulance 101 ⚠ UNVERIFIED</option>
+<option value="Italy">Italy — Ambulance 118 / 112 ⚠ UNVERIFIED</option>
+<option value="Jamaica">Jamaica — Ambulance 110 ⚠ UNVERIFIED</option>
+<option value="Japan">Japan — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="Jordan">Jordan — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Kazakhstan">Kazakhstan — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="Kenya">Kenya — Ambulance 112 / 999 / 911 ⚠ UNVERIFIED</option>
+<option value="Kiribati">Kiribati — Ambulance 194 / 195 ⚠ UNVERIFIED</option>
+<option value="Kuwait">Kuwait — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Kyrgyzstan">Kyrgyzstan — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Laos">Laos — Ambulance 195 ⚠ UNVERIFIED</option>
+<option value="Latvia">Latvia — Ambulance 113 ⚠ UNVERIFIED</option>
+<option value="Lebanon">Lebanon — Ambulance 140 ⚠ UNVERIFIED</option>
+<option value="Lesotho">Lesotho — Ambulance 121 ⚠ UNVERIFIED</option>
+<option value="Liberia">Liberia — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Libya">Libya — Ambulance 193 ⚠ UNVERIFIED</option>
+<option value="Liechtenstein">Liechtenstein — Ambulance 144 ⚠ UNVERIFIED</option>
+<option value="Lithuania">Lithuania — Ambulance 033 / 112 ⚠ UNVERIFIED</option>
+<option value="Luxembourg">Luxembourg — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Madagascar">Madagascar — Ambulance 124 ⚠ UNVERIFIED</option>
+<option value="Malawi">Malawi — Ambulance 998 ⚠ UNVERIFIED</option>
+<option value="Malaysia">Malaysia — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Maldives">Maldives — Ambulance 100 ⚠ UNVERIFIED</option>
+<option value="Mali">Mali — Ambulance 15 / 112 ⚠ UNVERIFIED</option>
+<option value="Malta">Malta — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Marshall Islands">Marshall Islands — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Mauritania">Mauritania — Ambulance 101 ⚠ UNVERIFIED</option>
+<option value="Mauritius">Mauritius — Ambulance 114 ⚠ UNVERIFIED</option>
+<option value="Mexico">Mexico — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Micronesia">Micronesia — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Moldova">Moldova — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Monaco">Monaco — Ambulance 112 / 18 ⚠ UNVERIFIED</option>
+<option value="Mongolia">Mongolia — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="Montenegro">Montenegro — Ambulance 124 / 112 ⚠ UNVERIFIED</option>
+<option value="Morocco">Morocco — Ambulance 15 ⚠ UNVERIFIED</option>
+<option value="Mozambique">Mozambique — Ambulance 117 ⚠ UNVERIFIED</option>
+<option value="Myanmar">Myanmar — Ambulance 192 ⚠ UNVERIFIED</option>
+<option value="Namibia">Namibia — Ambulance local town/city number ⚠ UNVERIFIED</option>
+<option value="Nauru">Nauru — Ambulance 111 ⚠ UNVERIFIED</option>
+<option value="Nepal">Nepal — Ambulance 102 ⚠ UNVERIFIED</option>
+<option value="Netherlands">Netherlands — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="New Zealand">New Zealand — Ambulance 111 ⚠ UNVERIFIED</option>
+<option value="Nicaragua">Nicaragua — Ambulance 128 ⚠ UNVERIFIED</option>
+<option value="Niger">Niger — Ambulance 15 ⚠ UNVERIFIED</option>
+<option value="Nigeria">Nigeria — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="North Korea">North Korea — Ambulance local numbers only ⚠ UNVERIFIED</option>
+<option value="North Macedonia">North Macedonia — Ambulance 194 / 112 ⚠ UNVERIFIED</option>
+<option value="Norway">Norway — Ambulance 113 ⚠ UNVERIFIED</option>
+<option value="Oman">Oman — Ambulance 9999 ⚠ UNVERIFIED</option>
+<option value="Pakistan">Pakistan — Ambulance 115 / 1122 ⚠ UNVERIFIED</option>
+<option value="Palau">Palau — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Palestine">Palestine — Ambulance 101 ⚠ UNVERIFIED</option>
+<option value="Panama">Panama — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Papua New Guinea">Papua New Guinea — Ambulance 111 ⚠ UNVERIFIED</option>
+<option value="Paraguay">Paraguay — Ambulance 141 ⚠ UNVERIFIED</option>
+<option value="Peru">Peru — Ambulance 106 ⚠ UNVERIFIED</option>
+<option value="Philippines">Philippines — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Poland">Poland — Ambulance 999 / 112 ⚠ UNVERIFIED</option>
+<option value="Portugal">Portugal — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Qatar">Qatar — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Romania">Romania — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Russia">Russia — Ambulance 103 / 112 ⚠ UNVERIFIED</option>
+<option value="Rwanda">Rwanda — Ambulance 912 ⚠ UNVERIFIED</option>
+<option value="Saint Kitts and Nevis">Saint Kitts and Nevis — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Saint Lucia">Saint Lucia — Ambulance 911 / 999 ⚠ UNVERIFIED</option>
+<option value="Saint Vincent and the Grenadines">Saint Vincent and the Grenadines — Ambulance 911 / 999 / 112 ⚠ UNVERIFIED</option>
+<option value="Samoa">Samoa — Ambulance 996 ⚠ UNVERIFIED</option>
+<option value="San Marino">San Marino — Ambulance 118 ⚠ UNVERIFIED</option>
+<option value="Sao Tome and Principe">Sao Tome and Principe — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Saudi Arabia">Saudi Arabia — Ambulance 997 ⚠ UNVERIFIED</option>
+<option value="Senegal">Senegal — Ambulance 18 ⚠ UNVERIFIED</option>
+<option value="Serbia">Serbia — Ambulance 194 ⚠ UNVERIFIED</option>
+<option value="Seychelles">Seychelles — Ambulance 151 ⚠ UNVERIFIED</option>
+<option value="Sierra Leone">Sierra Leone — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Singapore">Singapore — Ambulance 995 ⚠ UNVERIFIED</option>
+<option value="Slovakia">Slovakia — Ambulance 155 / 112 ⚠ UNVERIFIED</option>
+<option value="Slovenia">Slovenia — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Solomon Islands">Solomon Islands — Ambulance 111 ⚠ UNVERIFIED</option>
+<option value="Somalia">Somalia — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="South Africa">South Africa — Ambulance 10177 ⚠ UNVERIFIED</option>
+<option value="South Korea">South Korea — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="South Sudan">South Sudan — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Spain">Spain — Ambulance 112 / 061 ⚠ UNVERIFIED</option>
+<option value="Sri Lanka">Sri Lanka — Ambulance 110 ⚠ UNVERIFIED</option>
+<option value="Sudan">Sudan — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Suriname">Suriname — Ambulance 113 ⚠ UNVERIFIED</option>
+<option value="Sweden">Sweden — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Switzerland">Switzerland — Ambulance 144 ⚠ UNVERIFIED</option>
+<option value="Syria">Syria — Ambulance 110 ⚠ UNVERIFIED</option>
+<option value="Taiwan">Taiwan — Ambulance 119 ⚠ UNVERIFIED</option>
+<option value="Tajikistan">Tajikistan — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="Tanzania">Tanzania — Ambulance 114 ⚠ UNVERIFIED</option>
+<option value="Thailand">Thailand — Ambulance 1669 ⚠ UNVERIFIED</option>
+<option value="Timor-Leste">Timor-Leste — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Togo">Togo — Ambulance 8200 ⚠ UNVERIFIED</option>
+<option value="Tonga">Tonga — Ambulance 933 ⚠ UNVERIFIED</option>
+<option value="Trinidad and Tobago">Trinidad and Tobago — Ambulance 811 ⚠ UNVERIFIED</option>
+<option value="Tunisia">Tunisia — Ambulance 190 ⚠ UNVERIFIED</option>
+<option value="Turkey">Turkey — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Turkmenistan">Turkmenistan — Ambulance 03 (mobile 003) ⚠ UNVERIFIED</option>
+<option value="Tuvalu">Tuvalu — Ambulance 999 ⚠ UNVERIFIED</option>
+<option value="Uganda">Uganda — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Ukraine">Ukraine — Ambulance 103 ⚠ UNVERIFIED</option>
+<option value="United Arab Emirates">United Arab Emirates — Ambulance 998 ⚠ UNVERIFIED</option>
+<option value="United Kingdom">United Kingdom — Ambulance 999 / 112 ⚠ UNVERIFIED</option>
+<option value="United States">United States — Ambulance 911 ⚠ UNVERIFIED</option>
+<option value="Uruguay">Uruguay — Ambulance 105 ⚠ UNVERIFIED</option>
+<option value="Uzbekistan">Uzbekistan — Ambulance 103 / 112 ⚠ UNVERIFIED</option>
+<option value="Vanuatu">Vanuatu — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Vatican City">Vatican City — Ambulance 112 ⚠ UNVERIFIED</option>
+<option value="Venezuela">Venezuela — Ambulance 911 / 171 ⚠ UNVERIFIED</option>
+<option value="Vietnam">Vietnam — Ambulance 115 ⚠ UNVERIFIED</option>
+<option value="Yemen">Yemen — Ambulance 191 ⚠ UNVERIFIED</option>
+<option value="Zambia">Zambia — Ambulance 992 ⚠ UNVERIFIED</option>
+<option value="Zimbabwe">Zimbabwe — Ambulance 994 ⚠ UNVERIFIED</option></select>
+<p id="ambNum" style="margin-top:12px;font-weight:800"></p>
+<a class="bigbtn" id="ambCall" href="#" style="display:none">Call Ambulance</a>
+<a class="bigbtn" href="https://www.google.com/maps/search/ambulance+near+me" target="_blank" rel="noopener">Ambulance Near Me</a>
+<a class="bigbtn" href="https://www.google.com/maps/search/hospital+emergency+near+me" target="_blank" rel="noopener">Hospital Emergency Near Me</a>
+</div></section>
+
+<section><h2>Customer Login / Dashboard</h2><div class="secline">Free Demo account + Planned Member status (not active). <b>Demo Mode</b></div><div class="panelbox">
+<p><b>🟡 DEMO MODE</b> — ye browser-demo system hai. Asal backend server (login suraksha, OTP, receipt, subscription activation) phase pending hai, delivery 26 Dec 2026. Password yahan mat bharein — demo mein sirf naam/mobile se account banta hai.</p><p><b>Free Demo seema:</b> 7 din, sirf browser-demo — paper practice aur dashboard dekhna; asal subscription, receipt aur activation nahi milta. <b>Planned Member antar:</b> upar dikhe daam planned price hain — payment/activation not live. Asal activation backend aur legal approval ke baad hi hoga; tab tak koi activation daava nahi.</p>
+<label>Naam</label><input id="cName" placeholder="Your name">
+<label>Mobile / Email</label><input id="cId" placeholder="Mobile with country code / email">
+<label>Account type</label><select id="cType"><option>Free Demo</option><option>Planned Member (not active)</option></select>
+<button class="bigbtn" onclick="custLogin()">Register / Login (Demo)</button>
+<div id="custBox" style="margin-top:14px"></div>
+</div></section>
+
+<section id="free-checklist"><h2>Free Checklist — How to Verify a Forex Broker in Kenya</h2><div class="secline">Free education checklist. Education only. No profit is promised or guaranteed. Trading involves risk of loss.</div><div class="panelbox">
+<p><b>Important:</b> Kabir One Bot is not currently offering live trading, onboarding, or payments in Kenya. This checklist is for general education only and is not financial advice, a recommendation, or an invitation to trade.</p>
+<h3>Verify before you deposit — 6 steps</h3>
+<ol>
+<li><b>Open the official CMA register.</b> Go to the Capital Markets Authority (Kenya) licensees register: <a href="https://licensees.cma.or.ke/" target="_blank" rel="noopener">licensees.cma.or.ke</a></li>
+<li><b>Search the exact legal name.</b> Type the company's full legal name exactly as shown on its website, documents, and payment page. A similar name is not the same company.</li>
+<li><b>Match the licence number.</b> Confirm the licence number on the broker's website matches the number shown in the CMA register, and note the licence category (for example, Non-Dealing Online Forex Broker or Online Forex Money Manager).</li>
+<li><b>Match the domain and contact details.</b> Check that the website domain, email domain, physical address, and phone number match the licensed entity. Be careful with look-alike domains and social-media pages.</li>
+<li><b>Read the risk disclosure and terms.</b> Look for clear information on leverage, margin, spreads, fees, withdrawal conditions, and complaint handling. If risks are hidden or minimised, walk away.</li>
+<li><b>Test small and keep records.</b> Start with a demo first. Keep records of the licence check, terms, deposits, and withdrawals. Never share your password, OTP, or account credentials with anyone.</li>
+</ol>
+<h3>Red flags — stop and re-check</h3>
+<ul>
+<li>"Guaranteed profit", "daily income", or "100% safe" claims.</li>
+<li>Pressure to deposit quickly, or a bonus that expires if you ask questions.</li>
+<li>Payment requested to a personal bank account or personal mobile-money number.</li>
+<li>No licence number shown, or a licence number that belongs to a different company.</li>
+<li>Anyone asking for your trading-account password or OTP.</li>
+<li>Withdrawal rules that are unclear or change after deposit.</li>
+</ul>
+<p><b>The safe order: Verify the licence → read the risks → practise on demo → decide slowly.</b> If any step fails, do not deposit.</p>
+<p>Questions about this checklist: <a href="mailto:support@kabirgrowthformula.com">support@kabirgrowthformula.com</a> · <a href="mailto:info@kabirgrowthformula.com">info@kabirgrowthformula.com</a><br>
+<a href="https://kabir-one-bot.pages.dev/?utm_source=checklist&utm_medium=lead_magnet&utm_campaign=kenya_broker_verify">kabir-one-bot.pages.dev</a> · Prepared 13 December 2026. Licence information should always be re-checked on the official CMA register, as listings can change.</p>
+</div></section>
+<section id="safety-checks"><h2>7 Safety Checks Before Choosing a Trading Bot</h2><div class="secline">Education only — no profit is guaranteed.</div><div class="panelbox">
+<p>A trading bot is software, not a promise. Before you trust any automated tool with a live account, run these seven safety checks. If a provider cannot answer them clearly, that is your answer.</p>
+<ol>
+<li><b>Who is regulated — and for what?</b> Verify the exact legal name and licence number on the regulator's own register. A broker's licence is never the software company's licence.</li>
+<li><b>Where does your money sit?</b> Your capital should stay in your own account with the licensed broker or exchange — never in the bot seller's account.</li>
+<li><b>Is withdrawal permission disabled?</b> Any API connection should be limited to what is needed. Withdrawal permission must be off, and never share your password or OTP.</li>
+<li><b>Are risk limits written down?</b> Look for pre-declared limits: risk per trade, maximum exposure, a mandatory stop-loss, and a daily-loss stop. Discipline parameters are goals and limits, not guaranteed outcomes.</li>
+<li><b>Can you stop it instantly?</b> You should have an ON/OFF control and a kill switch you can use at any time, without asking permission.</li>
+<li><b>Are the claims honest?</b> Walk away from "guaranteed profit", "daily income", or "100% safe". Honest providers talk about risk first.</li>
+<li><b>Is support reachable before you pay?</b> Check for a real support email, clear refund/complaint terms, and straight answers about activation.</li>
+</ol>
+<p><b>Bottom line:</b> verify the licence, keep money in your own account, disable withdrawals, demand written risk limits, keep the stop button in your hand, reject guaranteed-profit claims, and test support first. No bot can guarantee returns.</p>
+<p><i>Education only. This article is not financial advice, a buy/sell recommendation, or a promise of profit. Kabir One Bot is not currently offering live trading, onboarding, or payments in Kenya. Learn more: <a href="https://kabir-one-bot.pages.dev/?utm_source=blog&utm_medium=seo&utm_campaign=safety_checks">kabir-one-bot.pages.dev</a> — Questions: <a href="mailto:support@kabirgrowthformula.com">support@kabirgrowthformula.com</a> · <a href="mailto:info@kabirgrowthformula.com">info@kabirgrowthformula.com</a></i></p>
+</div></section>
+<section id="policies"><h2>Privacy · Terms · Refund · Risk Disclosure</h2><div class="secline">Graahak ke saare niyam ek jagah, kholkar padhein.</div><div class="panelbox">
+<div class="policybtns"><a href="#privacy-policy">Privacy Policy</a><a href="#terms-policy">Terms</a><a href="#refund-policy">Refund Policy</a><a href="#partner-policy">Partner Programme</a><a href="#risk-definitions">Risk Disclosure</a></div>
+<h3 id="privacy-policy">Privacy Policy</h3>
+<ul><li>Sirf naam, contact aur subscription jaankari li jati hai, seva dene ke liye.</li><li>Trading paisa, broker password, exchange password aur private keys kabhi hamare paas nahi aate, aur kabhi maange nahi jayenge.</li><li>Data becha nahi jata. Public sampark sirf support@kabirgrowthformula.com aur info@kabirgrowthformula.com hai.</li><li>Apni jaankari sudharne ya hatane ke liye support mail par likhein.</li></ul>
+<h3 id="terms-policy">Terms &amp; Conditions</h3>
+<ul><li>Ye software + education service hai — level records aur discipline settings. Tip, call ya personalised recommendation nahi hai. Kabir One Bot SEBI-registered nahi hai.</li><li>Kabir One Bot is international only. Registration, onboarding, payment, paper trading and advertising are blocked in India until applicable permission and written broker approval are received. Bharat mein keval wahi gatividhiyan uplabdh hongi jo lagu RBI/SEBI niyamon ke anusaar anumati praapt hon; koi unauthorised offshore Forex live/API/auto-order suvidha Bharatiya upyogkarta ko nahi di jayegi.</li><li>Bharat ke bahar live suvidha keval wahan, jahan sthaniya kanoon aur broker/exchange API, KYC aur compliance shartein poori hon. Bina kanooni aur broker/API manzoori ke live trading chalu nahi hogi.</li><li>25 broker + 16 exchange keval external links hain — approved broker/exchange ya 41 approved desh nahi.</li><li>Joining apni marzi se hai, koi zabardasti nahi.</li></ul>
+<h3 id="refund-policy">Refund / Complaint Policy</h3>
+<ul><li>Complaint ya refund request Dashboard se ya support@kabirgrowthformula.com par bhejein; jawab 7 working din ke andar diya jayega.</li><li>Is preview/page par payment live nahi hai. Bhavishya mein payment shuru hone par refund shartein payment se pehle likhit roop mein di jayengi.</li><li>Partner programme live hone ke baad, refund par sambandhit commission kata / adjust hoga; abhi referral/earning active nahi hai.</li><li>Bina likhit confirmation ke koi plan active nahi mana jayega.</li></ul>
+<h3>Partner Programme Shartein (saar)</h3>
+<ul><li>Partner programme abhi waitlist only hai; referral/earning active nahi hai.</li><li>40% commission sirf officially live programme ke confirmed + settled payment par lagu hoga. Click/enquiry/registration/waitlist par commission nahi banta.</li><li>Koi income guaranteed nahi hai. Poori shartein upar Partner Programme — Waitlist Only section mein di hain.</li></ul>
+<h3>Risk Disclosure</h3>
+<ul><li>Profit aur loss dono sambhav hain, koi profit guarantee nahi. 7% objective lakshya hai, vaada nahi.</li><li>Paper trading virtual hai; asal trading ka risk graahak ka apna hai. Apna paisa hamesha apne broker/exchange account mein rehta hai.</li></ul>
+</div></section>
+<section id="india-seva"><h2>India — Blocked</h2><div class="panelbox"><p>Kabir One Bot is international only. Registration, onboarding, payment, paper trading and advertising are blocked in India until applicable permission and written broker approval are received. No India plan, registration, onboarding, payment, trading or advertising is offered on this page.</p></div></section>
+<section><h2>Broker / Exchange Board — Sach Ghoshna</h2><div class="secline">41 link ka matlab 41 desh approved nahi.</div><div class="panelbox">
+<p><b>25 Forex broker + 16 Crypto exchange = 41 official links.</b> This does <b>not</b> mean live trading is approved in 41 countries. No country is shown as "Approved" until regulator, licence, product permission and API permission are verified with official proof. Live trading / API / auto-order is <b>closed everywhere today</b> — education and paper trading only. Crypto: we never ask for your private keys; your funds stay in your own exchange account; deposit, withdrawal and custody are not offered. Any VDA service in India will start only after FIU-IND registration and compliance, where applicable.</p>
+</div></section>
+
+<section><h2>Rules &amp; Disclaimer</h2><div class="secline">Saare niyam saaf shabdon mein. <b>1 page</b></div><div class="panelbox">
+<ul>
+<li>Profit and loss are both possible. No profit is guaranteed.</li>
+<li>Your broker / exchange account is yours alone. Your trading money always stays in your own account.</li>
+<li>This is a software and education service — level records and discipline settings. Not a tip, call or recommendation. Not SEBI-registered.</li>
+<li>Joining is your own choice. There is no compulsion.</li>
+<li>Kabir One Bot is not available in India. Registration, onboarding, payment, paper trading and advertising are blocked in India until applicable permission and written broker approval are received. We do not connect Indian users to any unauthorised offshore Forex broker for live trading, API or auto-order facility. Any Indian Forex facility will be offered only through RBI-authorised persons, for permitted products, on authorised electronic trading platforms (ETPs) / recognised exchanges, and only after eligibility and permission are verified. Indian stock-market API/algo facilities will be offered only after the applicable broker, exchange and SEBI process is completed. We do not provide buy/sell recommendations or personalised investment advice. Kabir One Bot is not SEBI-registered. Outside India, activation only where legally permitted in your country, on your own broker account.</li>
+<li><b>Broker connection, deposit and auto-trade are NOT live yet.</b> Today this is a demo / paper-trading and discipline system only. Live automation will open only where your country's law and your broker/exchange API, KYC and compliance rules allow it — on your own broker account, with your own money.</li>
+</ul></div></section>
+
+<footer><div style="text-align:center;margin:6px 0"><img src="img/kabir-mohar.png" alt="Kabir One Bot mohar — By Developer Kabir Team" style="height:120px;width:auto"></div>Kabir One Bot · support@kabirgrowthformula.com · info@kabirgrowthformula.com</footer>
+</main>
+
+<div class="sheet" id="sheet"><div class="panel">
+<button class="close" onclick="closeSheet()">✕ Close</button>
+<h3 id="dName"></h3>
+<div class="p" id="dPrice"></div>
+<div id="dBody"></div>
+<div class="rules">
+<h4>Rules &amp; Regulations</h4>
+<ul>
+<li>Profit and loss are both possible. No profit is guaranteed, and the company is not responsible for your profit or loss.</li>
+<li>Your broker / exchange account is yours alone. Your trading money always stays in your own account; the company never holds customer trading money.</li>
+<li>This is a software and education service — level records and discipline settings. It is not a tip, call or recommendation. Not SEBI-registered.</li>
+<li>Joining is your own choice. There is no compulsion.</li>
+<li>Discipline rules: risk 4% per trade, capital use 15% or 25%, maximum exposure 25%, profit objective 7%.</li>
+</ul>
+<p class="small">Kabir One Bot is not available in India. Registration, onboarding, payment, paper trading and advertising are blocked in India until applicable permission and written broker approval are received. We do not connect Indian users to any unauthorised offshore Forex broker for live trading, API or auto-order facility. Any Indian Forex facility will be offered only through RBI-authorised persons, for permitted products, on authorised electronic trading platforms (ETPs) / recognised exchanges, and only after eligibility and permission are verified. Indian stock-market API/algo facilities will be offered only after the applicable broker, exchange and SEBI process is completed. We do not provide buy/sell recommendations or personalised investment advice. Kabir One Bot is not SEBI-registered. Outside India, any future activation will be available only where it is legally permitted in your country, after backend/legal approval, on your own broker account, by your own choice. Payment/activation is not live on this page. <b>Broker connection, deposit and auto-trade are not live yet — this is a demo / paper-trading and discipline system today.</b></p>
+<button class="done" id="doneBtn">Done — I Agree</button>
+<div class="enquirybox" id="enquiryBox">
+<a href="#kenya-checklist" onclick="closeSheet()">Enquiry / Waitlist Form</a>
+</div>
+<p class="small" id="enquiryNote"></p>
+</div>
+</div></div>
+
+<div class="robotpanel" id="robotPanel" role="dialog" aria-label="Kabir Rahbar Robot">
+<button class="rclose" onclick="toggleRobot(false)">✕ Close</button>
+<h3>Kabir Rahbar Robot</h3>
+<p class="greet"><b>Namaste Sir/Madam, main Kabir Rahbar — Kabir ka Rahbar hoon. Bataiye, main aapki kya seva kar sakta hoon?</b></p>
+<p class="sub2">Aap jis bhasha mein bolenge ya likhenge, main usi bhasha mein jawab dunga — 100+ languages, koi language-choice jhanjhat nahi. Platform ke system, software, tools aur dashboard ki A-to-Z jaankari bilkul FREE hai. Duniya bhar ki extra service ke liye planned plan waitlist mein hai — payment/activation abhi live nahi hai.</p>
+<select id="robotLang" aria-label="Language" style="display:none"></select>
+<div class="chatlog" id="chatLog"></div>
+<div class="quick">
+<button onclick="quickAsk('Bot service ke baare mein batao')">Bot Service</button>
+<button onclick="quickAsk('Plan aur price batao')">Plans &amp; Price</button>
+<button onclick="quickAsk('Mujhe dusri jaankari aur help chahiye')">Other Help</button>
+<button onclick="showRobotPlans()">Robot Plans</button>
+</div>
+<div class="askrow">
+<input id="robotInput" placeholder="Apni language mein likhiye / Type here">
+<button class="mic" onclick="robotMic()" title="Bolkar puchein">🎤</button>
+<button onclick="robotAsk()">Send</button>
+</div>
+<p class="sub2" style="margin-top:12px;border:1px solid #d4af3766;border-radius:12px;padding:10px 12px"><b style="color:var(--gold2)">Block Niyam:</b> Main sirf lawful kaam mein madad karunga. Fraud, jhooth ya gaali-galauj par pehli baar <b>7 din block</b>, dobara karne par <b>1 mahina block</b>, phir bhi niyam toda to yahi <b>7-din / 1-mahina cycle</b> chalta rahega.</p>
+<div id="robotPlans" style="display:none">
+<p class="sub2" style="margin-top:14px"><b style="color:var(--gold2)">Kabir Rahbar Robot Plans — Planned / Waitlist</b> — neeche planned price hai; payment/activation not live. Interest ke liye enquiry/waitlist form use karein.</p>
+<div class="rplans" id="rplanGrid"></div>
+</div>
+</div>
+
+<script>
+const CANDLES='<svg viewBox="0 0 300 150" preserveAspectRatio="none"><polyline points="0,120 40,100 80,112 120,72 160,84 200,44 240,58 300,20" fill="none" stroke="#00e676" stroke-width="3" opacity=".85"/><g fill="#00e676" opacity=".8"><rect x="30" y="88" width="12" height="34"/><rect x="110" y="58" width="12" height="38"/><rect x="190" y="34" width="12" height="34"/><rect x="262" y="16" width="12" height="30"/></g><g fill="#ff5252" opacity=".8"><rect x="70" y="96" width="12" height="26"/><rect x="150" y="70" width="12" height="28"/><rect x="228" y="44" width="12" height="26"/></g></svg>';
+const PRODUCTS=[
+{name:"Bot Trial — 7 Days",img:"img/trial.jpg",was:null,price:"$15",art:"gold",sym:"7 DAYS",
+ body:"<p>Planned education/discipline access for 7 days.</p><ul><li>Level records, 2–4 updates a day</li><li>Discipline Guard settings</li><li>Broker / exchange board access</li></ul>"},
+{name:"Bot — 1 Month",img:"img/bot1m.jpg",was:null,price:"$59",art:"chart",sym:"1 MONTH",
+ body:"<p>Planned education/discipline access for 1 month.</p><ul><li>Level records, 2–4 updates a day</li><li>Discipline Guard settings</li><li>Broker / exchange board access</li></ul>"},
+{name:"Bot — 3 Months",img:"img/bot3m.jpg",was:null,price:"$149",art:"crypto",sym:"₿ 3M",
+ body:"<p>Planned education/discipline access for 3 months.</p><ul><li>Level records, 2–4 updates a day</li><li>Discipline Guard settings</li><li>Broker / exchange board access</li></ul>"},
+{name:"Bot — 6 Months",img:"img/bot6m.jpg",was:null,price:"$259",art:"deep",sym:"6 MONTHS",
+ body:"<p>Planned education/discipline access for 6 months.</p><ul><li>Level records, 2–4 updates a day</li><li>Discipline Guard settings</li><li>Broker / exchange board access</li></ul>"},
+{name:"Bot — 1 Year",img:"img/bot1y.jpg",was:null,price:"$449",art:"gold",sym:"GOLD 1Y",
+ body:"<p>Planned education/discipline access for 1 year.</p><ul><li>Level records, 2–4 updates a day</li><li>Discipline Guard settings</li><li>Broker / exchange board access</li><li>Partner waitlist interest only — referral/earning not active</li></ul>"},
+{name:"Kabir Chart — Bank Nifty",img:"img/kabirchart.jpg",was:null,price:"Price — Kabir approval pending",art:"chart",sym:"BANK NIFTY",
+ body:"<p>Kabir Chart for Bank Nifty — UP LEVEL / DOWN LEVEL / WAIT records with Objective and Risk level together.</p><ul><li>Bank Nifty only</li><li>Level records, 2–4 updates a day</li></ul>"}
+];
+const grid=document.getElementById('products');
+PRODUCTS.forEach((p,i)=>{
+ const b=document.createElement('button');b.className='card';
+ b.innerHTML=`<img class="photo" src="${p.img}" alt="${p.name}" loading="lazy"><div class="name">${p.name}</div><div class="price">${p.price}<span class="plannedprice">Planned price — payment/activation not live</span></div><span class="clickbtn">Details / Waitlist</span>`;
+ b.onclick=()=>openProduct(i);grid.appendChild(b);
+});
+const tickItems=PRODUCTS.map(p=>`<span><b>${p.name}</b> <span class="up">${p.price} planned — payment/activation not live</span></span>`).join('<span>◆</span>');
+document.getElementById('ticker').innerHTML=tickItems+'<span>◆</span>'+tickItems+'<span>◆</span>';
+let mode='product',brokerUrl=null,currentProduct=null;
+function showSheet(name,priceHtml,bodyHtml){
+ document.getElementById('dName').textContent=name;
+ document.getElementById('dPrice').innerHTML=priceHtml;
+ document.getElementById('dBody').innerHTML=bodyHtml;
+ document.getElementById('enquiryBox').classList.remove('show');
+ document.getElementById('enquiryNote').textContent='';
+ const d=document.getElementById('doneBtn');d.style.display='block';
+ document.getElementById('sheet').classList.add('open');
+}
+function openProduct(i){mode='product';const p=PRODUCTS[i];currentProduct=p;
+ showSheet(p.name,p.price+'<span class="plannedprice">Planned price — payment/activation not live</span>',p.body);}
+function closeSheet(){document.getElementById('sheet').classList.remove('open')}
+document.getElementById('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+document.getElementById('doneBtn').onclick=()=>{
+ document.getElementById('doneBtn').style.display='none';
+ if(mode==='broker'&&brokerUrl){window.open(brokerUrl,'_blank','noopener');closeSheet();}
+ else{document.getElementById('enquiryBox').classList.add('show');document.getElementById('enquiryNote').textContent='Payment/activation live nahi hai. Sirf enquiry/waitlist form ka raasta hai.';}
+};
+document.querySelectorAll('.bcard').forEach(b=>{
+ b.onclick=()=>{mode='broker';brokerUrl=b.dataset.url;
+  showSheet(b.dataset.name,'','<p><b>Connection Opening Soon.</b> Broker/exchange connection, deposit and auto-trade are not live yet. External link only — not an approved broker/exchange and not a recommendation. After Rules, Done opens only the official website of '+b.dataset.name+'. Your account and your money stay with your broker/exchange, under the laws of your own country. India is blocked until applicable permission and written broker approval are received.</p>');};
+});
+
+
+const ROBOT_PLANS=[
+{name:"Rahbar Robot — 7 Days",price:"$9"},
+{name:"Rahbar Robot — 15 Days",price:"$15"},
+{name:"Rahbar Robot — 1 Month",price:"$25"},
+{name:"Rahbar Robot — 3 Months",price:"$59"},
+{name:"Rahbar Robot — 6 Months",price:"$99"},
+{name:"Rahbar Robot — 12 Months",price:"$169"}
+];
+const LANGS=[["hi-IN","Hindi"],["mr-IN","Marathi"],["en-IN","English"],["kn-IN","Kannada"],["ta-IN","Tamil"],["te-IN","Telugu"],["bn-IN","Bengali"],["gu-IN","Gujarati"],["pa-IN","Punjabi"],["ml-IN","Malayalam"],["ur-IN","Urdu"],["ar-SA","Arabic"],["es-ES","Spanish"],["fr-FR","French"],["de-DE","German"],["pt-BR","Portuguese"],["ru-RU","Russian"],["ja-JP","Japanese"],["ko-KR","Korean"],["zh-CN","Chinese"],["id-ID","Indonesian"],["tr-TR","Turkish"],["it-IT","Italian"],["nl-NL","Dutch"],["pl-PL","Polish"],["th-TH","Thai"],["vi-VN","Vietnamese"],["fa-IR","Persian"],["ps-AF","Pashto"],["ne-NP","Nepali"],["si-LK","Sinhala"],["my-MM","Burmese"],["km-KH","Khmer"],["sw-KE","Swahili"],["ha-NG","Hausa"],["yo-NG","Yoruba"],["am-ET","Amharic"],["uk-UA","Ukrainian"],["ro-RO","Romanian"],["el-GR","Greek"],["sv-SE","Swedish"],["da-DK","Danish"],["fi-FI","Finnish"],["nb-NO","Norwegian"],["cs-CZ","Czech"],["hu-HU","Hungarian"],["bg-BG","Bulgarian"],["hr-HR","Croatian"],["sk-SK","Slovak"],["ms-MY","Malay"],["fil-PH","Filipino"]];
+const langSel=document.getElementById('robotLang');
+LANGS.forEach(l=>{const o=document.createElement('option');o.value=l[0];o.textContent=l[1]+' ('+l[0]+')';langSel.appendChild(o);});
+const opt100=document.createElement('option');opt100.value='en-IN';opt100.textContent='100+ languages — apni language mein likhein / bolein';langSel.appendChild(opt100);
+let robotGreeted=false;
+function robotSpeakHook(t){var r=document.getElementById('robotFixed');if(r){r.classList.add('talking');setTimeout(function(){r.classList.remove('talking')},Math.min(9000,1800+t.length*55));}} function robotSpeak(text){try{robotSpeakHook(arguments[0]||'')}catch(e){}
+ if(!window.speechSynthesis)return;
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);
+ u.lang=langSel.value||'hi-IN';u.rate=.95;speechSynthesis.speak(u);
+}
+function addMsg(text,who){
+ const d=document.createElement('div');d.className='msg '+who;d.textContent=text;
+ const log=document.getElementById('chatLog');log.appendChild(d);log.scrollTop=log.scrollHeight;
+}
+function robotReply(text){addMsg(text,'bot');robotSpeak(text);}
+function toggleRobot(open){
+ const p=document.getElementById('robotPanel');
+ const show=(open===undefined)?!p.classList.contains('show'):open;
+ p.classList.toggle('show',show);
+ if(show&&!robotGreeted){robotGreeted=true;
+  robotReply('Namaste Sir/Madam, main Kabir Rahbar — Kabir ka Rahbar hoon. Bataiye, main aapki kya seva kar sakta hoon?');}
+ if(!show&&window.speechSynthesis)speechSynthesis.cancel();
+}
+document.addEventListener('DOMContentLoaded',()=>{document.getElementById('robotFixed').onclick=()=>toggleRobot();});
+let rahbarActivated=false;
+document.addEventListener('pointerdown',function rahbarFirstTouch(e){
+ if(rahbarActivated)return;rahbarActivated=true;
+ if(e.target.closest('#robotFixed')||e.target.closest('#robotPanel'))return;
+ if(!robotGreeted){robotGreeted=true;
+  const b=document.getElementById('robotBubble');
+  if(b){b.textContent='Namaste Sir/Madam, main Kabir Rahbar — Kabir ka Rahbar hoon. Bataiye, main aapki kya seva kar sakta hoon?';b.classList.add('show');setTimeout(()=>b.classList.remove('show'),9000);}
+  robotSpeak('Namaste Sir/Madam, main Kabir Rahbar — Kabir ka Rahbar hoon. Bataiye, main aapki kya seva kar sakta hoon?');}
+},true);
+function showRobotPlans(){
+ const box=document.getElementById('robotPlans');box.style.display='block';
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+const rgrid=document.getElementById('rplanGrid');
+ROBOT_PLANS.forEach((p,i)=>{
+ const b=document.createElement('button');b.className='rplan';
+ b.innerHTML='<img class="photo" src="img/robot'+(i+1)+'.jpg" alt="'+p.name+'" loading="lazy"><div class="rn">'+p.name+'</div><div class="rp">'+p.price+'<span class="plannedprice">Planned price — payment/activation not live</span></div><span class="clickbtn">Details / Waitlist</span>';
+ b.onclick=()=>openRobotPlan(i);rgrid.appendChild(b);
+});
+function openRobotPlan(i){mode='product';const p=ROBOT_PLANS[i];currentProduct=p;
+ showSheet(p.name,p.price+'<span class="plannedprice">Planned price — payment/activation not live</span>','<p>Kabir Rahbar Robot seva — '+p.name.split('— ')[1]+' ke liye. Robot aapki language mein guide karega: platform service ki jaankari, plan ki madad, aur alag sevaon ke liye raasta.</p><ul><li>100+ language mein baat</li><li>Voice + text jawab</li><li>Planned service — payment/activation not live; sirf waitlist</li></ul><p>Extra service: call ka madhyam + bahubhashi madad. Sirf lawful kaam. Block niyam: fraud/jhooth/gaali par pehli baar 7 din block, dobara 1 mahina, phir bhi tode to 7-din/1-mahina cycle.</p>');}
+const BANNED=['police','rajneeti','politic','election','party','jaati','caste','fraud','scam','hack','cheat','nakli','fake document','website bana','app bana','website banana','app banana','build website','build app','make website','make app','develop website','develop app'];
+const PLATFORM=['bot','plan','price','daam','kabir chart','broker','trading','level','paper','trial','subscription','gold','crypto','bank nifty','crude','bitcoin','service','seva','platform','join','activate','payment','pay'];
+function robotAnswer(q){
+ const s=q.toLowerCase();
+ if(BANNED.some(w=>s.includes(w))){
+  return 'Maaf kijiye, ye kaam main nahi karunga. Main sirf lawful kaam mein madad karunga. Fraud, jhooth ya gaali-galauj par pehli baar 7 din block, dobara karne par 1 mahina block, phir bhi niyam toda to yahi 7-din / 1-mahina cycle chalta rahega.';}
+ if(PLATFORM.some(w=>s.includes(w))){
+  return 'Platform ki A-to-Z jaankari bilkul FREE hai. Kabir One Bot Kenya mein education only hai — live trading, payment ya profit promise nahi hai. India registration, onboarding, payment, trading aur ads closed hain. Upar free Kenya checklist form hai; planned plans ke liye sirf enquiry/waitlist hai, payment/activation live nahi hai.';}
+ return 'Ye planned extra service waitlist mein hai. Planned price: 7 Days $9, 15 Days $15, 1 Month $25, 3 Months $59, 6 Months $99, 12 Months $169. Payment/activation abhi live nahi hai; interest ke liye enquiry/waitlist form use karein.';
+}
+function robotAsk(){
+ const inp=document.getElementById('robotInput');const q=inp.value.trim();if(!q)return;
+ if(/[\u0900-\u097F]/.test(q))langSel.value='hi-IN';
+ addMsg(q,'me');inp.value='';
+ const ans=robotAnswer(q);
+ setTimeout(()=>{robotReply(ans);
+  if(!PLATFORM.some(w=>q.toLowerCase().includes(w))||/plan|price|daam/.test(q.toLowerCase()))showRobotPlans();
+ },250);
+}
+function quickAsk(q){document.getElementById('robotInput').value=q;robotAsk();}
+document.getElementById('robotInput').addEventListener('keydown',e=>{if(e.key==='Enter')robotAsk();});
+function robotMic(){
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){robotReply('Is browser mein bolkar puchne ki suvidha nahi hai. Aap likhkar puch sakte hain, main jawab bolkar bhi dunga.');return;}
+ const r=new SR();r.lang=langSel.value||'hi-IN';r.interimResults=false;
+ r.onresult=e=>{document.getElementById('robotInput').value=e.results[0][0].transcript;robotAsk();};
+ r.onerror=()=>robotReply('Awaaz saaf nahi aayi. Dobara bolein ya likhkar puchein.');
+ r.start();
+}
+function paperLoad(){try{return JSON.parse(localStorage.getItem('kob_paper')||'[]')}catch(e){return[]}}
+function paperRender(){
+ const h=paperLoad();const box=document.getElementById('paperBox');if(!box)return;
+ const exposure=h.reduce((a,o)=>a+o.use,0);
+ let html='<h4>Paper Order History (is browser mein save)</h4>';
+ if(!h.length){html+='<p class="small">Abhi koi paper order nahi. Virtual balance: order lagte hi yahan dikhega.</p>';}
+ else{
+  html+='<p class="small"><b>Performance summary:</b> kul order '+h.length+' · kul virtual exposure '+exposure.toLocaleString()+' · kul risk seema '+h.reduce((a,o)=>a+o.risk,0).toLocaleString()+' · kul objective '+h.reduce((a,o)=>a+o.obj,0).toLocaleString()+'</p><ul>';
+  h.slice().reverse().forEach(o=>{html+='<li>'+o.time+' · '+o.sym+' · '+o.dir+' · capital '+o.cap.toLocaleString()+' · use '+o.pct+'% = '+o.use.toLocaleString()+' · Risk '+o.risk.toLocaleString()+' · Objective '+o.obj.toLocaleString()+'</li>';});
+  html+='</ul><button class="bigbtn" onclick="localStorage.removeItem(\'kob_paper\');paperRender()">History Clear Karein</button>';
+ }
+ box.innerHTML=html;
+}
+function paperOrder(){
+ const cap=parseFloat(document.getElementById('tCap').value)||0;
+ const pct=parseFloat(document.getElementById('tPct').value);
+ const msg=document.getElementById('tMsg');
+ if(cap<=0){msg.textContent='Please enter your capital.';return;}
+ if(pct>25){msg.textContent='⛔ BLOCK / WAIT — 25% cap se bahar order band hai. Capital per trade adhiktam 25% hai (discipline suraksha). Cap ke andar chun kar phir order lagayein.';return;}
+ const use=cap*pct/100;
+ const o={time:new Date().toLocaleString(),sym:document.getElementById('tSym').value,dir:document.getElementById('tDir').value,cap:cap,pct:pct,use:use,risk:cap*0.04,obj:cap*0.07};
+ const h=paperLoad();h.push(o);localStorage.setItem('kob_paper',JSON.stringify(h));
+ msg.textContent=o.sym+' · '+o.dir+' paper order recorded. Capital use '+pct+'% = '+use.toLocaleString()+' · Risk seema 4% of capital = '+o.risk.toLocaleString()+' · Objective lakshya 7% of capital = '+o.obj.toLocaleString()+' (guarantee nahi). Virtual paper only.';
+ paperRender();
+}
+paperRender();
+const ambSel=document.getElementById('ambCountry');
+function ambShow(){const o=ambSel.options[ambSel.selectedIndex];if(!o)return;
+ document.getElementById('ambNum').textContent='⚠ UNVERIFIED — '+o.textContent+' · Emergency mein sthaniya official number pehle istemal karein.';
+ const num=(o.textContent.split('Ambulance')[1]||'').trim().split(' ')[0].replace(/[^0-9+]/g,'');
+ const c=document.getElementById('ambCall');
+ if(num){c.href='tel:'+num;c.style.display='block';c.textContent='Call Ambulance — '+num;}else{c.style.display='none';}}
+ambSel.onchange=ambShow;
+document.getElementById('ambSearch').oninput=e=>{const q=e.target.value.toLowerCase();
+ for(const o of ambSel.options){o.style.display=o.textContent.toLowerCase().includes(q)?'':'none';}};
+const checklistForm=document.getElementById('kenyaChecklistForm');
+const checklistCountry=document.getElementById('checklistCountry');
+const checklistStop=document.getElementById('checklistStop');
+function checklistIndiaCheck(){
+ const blocked=checklistCountry.value==='India';
+ checklistStop.classList.toggle('show',blocked);
+ return blocked;
+}
+checklistCountry.addEventListener('change',checklistIndiaCheck);
+document.getElementById('checklistStartedAt').value=String(Date.now());
+checklistForm.addEventListener('submit',async function(e){
+ e.preventDefault();
+ const msg=document.getElementById('checklistMsg');
+ const btn=document.getElementById('checklistSubmit');
+ if(checklistIndiaCheck()){
+  msg.textContent='';
+  checklistStop.scrollIntoView({behavior:'smooth',block:'nearest'});
+  return;
+ }
+ if(!this.checkValidity()){
+  msg.textContent='Please fill all required fields and tick the education-only consent.';
+  this.reportValidity();
+  return;
+ }
+ const f=new FormData(this);
+ const payload={
+  name:String(f.get('name')||'').trim(),
+  contact:String(f.get('contact')||'').trim(),
+  country:String(f.get('country')||'').trim(),
+  interest:String(f.get('interest')||'').trim(),
+  consent:document.getElementById('checklistConsent').checked,
+  company:String(f.get('company')||''),
+  started_at:Number(f.get('started_at')||0),
+  source:'kabir-one-bot-kenya-checklist',
+  page:location.pathname
+ };
+ btn.disabled=true;
+ btn.textContent='Saving...';
+ msg.textContent='Entry server par save ho rahi hai...';
+ try{
+  const res=await fetch('/api/checklist',{
+   method:'POST',
+   headers:{'Content-Type':'application/json'},
+   body:JSON.stringify(payload)
+  });
+  const data=await res.json().catch(()=>({}));
+  if(!res.ok||!data.ok||!data.reference) throw new Error(data.error||('HTTP '+res.status));
+  msg.innerHTML='Thank you. Your entry is saved. Reference: <b>'+String(data.reference).replace(/[<>&"]/g,'')+'</b>. <a href="#free-checklist">Checklist ke 6 steps aur red flags abhi padhein</a>. Support team aapke diye contact par copy bhejegi.';
+  this.reset();
+  document.getElementById('checklistStartedAt').value=String(Date.now());
+ }catch(err){
+  msg.innerHTML='Sorry, entry save nahi hui. Dobara try karein ya <a href="mailto:support@kabirgrowthformula.com">support@kabirgrowthformula.com</a> par mail karein.';
+ }finally{
+  btn.disabled=false;
+  btn.textContent='Free Checklist Bhejo';
+ }
+});
+
+function custLogin(){
+ const name=document.getElementById('cName').value.trim();
+ const id=document.getElementById('cId').value.trim();
+ const type=document.getElementById('cType').value;
+ const box=document.getElementById('custBox');
+ if(!name||!id){box.innerHTML='<p class="small">Naam aur mobile/email bharein.</p>';return;}
+ const start=new Date();const exp=new Date(start.getTime()+(type==='Free Demo'?7:30)*86400000);
+ const acct={name:name,id:id,type:type,start:start.toLocaleDateString(),expiry:exp.toLocaleDateString()};
+ localStorage.setItem('kob_customer',JSON.stringify(acct));
+ custRender();
+}
+function custRender(){
+ const box=document.getElementById('custBox');if(!box)return;
+ let a=null;try{a=JSON.parse(localStorage.getItem('kob_customer')||'null')}catch(e){}
+ if(!a){box.innerHTML='<p class="small">Login karne par dashboard yahan dikhega — subscription, expiry, renewal, receipt, complaint/refund.</p>';return;}
+ box.innerHTML='<h4>Dashboard — '+a.name+'</h4><ul>'
+ +'<li>Mode: <b>🟡 DEMO MODE</b> (backend server phase pending, 26 Dec 2026)</li>'
+ +'<li>Account: <b>'+a.type+'</b> · ID: '+a.id+'</li>'
+ +'<li>Subscription start: '+a.start+' · <b>Expiry: '+a.expiry+'</b></li>'
+ +'<li>Renewal: abhi live nahi — planned price par payment/activation not live; sirf enquiry/waitlist</li>'
+ +'<li>Virtual Balance (Demo): <b>₹10,00,000</b> · Paper orders is browser mein: <b>'+paperLoad().length+'</b> (history Paper Terminal mein)</li>'
+ +'<li>Payment History (Demo): koi asal payment record nahi — asal payment, receipt aur activation backend phase mein, delivery 26 Dec 2026</li></ul>'
+ +'<button class="bigbtn" onclick="custReceipt()">Receipt Download (Demo)</button>'
+ +'<label>Complaint / Refund Request</label><input id="cReq" placeholder="Apni baat likhein">'
+ +'<button class="bigbtn" onclick="custRequest()">Request Bhejein (Demo)</button>'
+ +'<p class="small" id="cReqMsg"></p>'
+ +'<button class="bigbtn" onclick="localStorage.removeItem(\'kob_customer\');custRender()">Logout</button>';
+}
+function custReceipt(){
+ let a=null;try{a=JSON.parse(localStorage.getItem('kob_customer')||'null')}catch(e){}
+ if(!a)return;
+ const txt='KABIR ONE BOT — DEMO RECEIPT (asal payment receipt backend phase mein)\nNaam: '+a.name+'\nID: '+a.id+'\nAccount: '+a.type+'\nStart: '+a.start+'\nExpiry: '+a.expiry+'\nMode: DEMO — koi asal bhugtan is receipt se sabit nahi hota.';
+ const b=new Blob([txt],{type:'text/plain'});const u=URL.createObjectURL(b);
+ const l=document.createElement('a');l.href=u;l.download='Kabir-One-Bot-Demo-Receipt.txt';l.click();URL.revokeObjectURL(u);
+}
+function custRequest(){
+ const v=document.getElementById('cReq').value.trim();
+ document.getElementById('cReqMsg').textContent=v?('Request note ho gayi (demo): '+v+' — asal ticket system backend phase mein, 26 Dec 2026.'):'Pehle apni baat likhein.';
+}
+custRender();
+</script>
+
+<div class="robotbubble" id="robotBubble"></div>
+<div class="robotfixed" id="robotFixed" title="Rahbar Robot"><img class="rahbarimg" src="img/rahbar-working.jpg" alt="Kabir Rahbar — headphone pehne, nachta hua robot guide, bina chashme"></div>
+</body>
+</html>
